@@ -2,7 +2,7 @@ sudo playitd --socket-path /run/playit/playitd.sock
 
 sudo playit --socket-path /run/playit/playitd.sock
 
-java -Xms1G -Xmx2G -Dcom.mojang.eula.agree=true -jar server.jar --nogui --bonusChest   
+java -Xms12G -Xmx14G -Dcom.mojang.eula.agree=true -jar server.jar --nogui --bonusChest   
 
 git add .   
 

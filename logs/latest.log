@@ -1,1424 +1,166 @@
-[00:00:05] [Server thread/INFO]: OPlechStyles issued server command: /summon minecraft:mannequin ~ ~ ~
-[00:00:05] [Server thread/INFO]: [OPlechStyles: Summoned new Mannequin]
-[00:00:25] [User Authenticator #47/INFO]: UUID of player kyo_saint is a8c8e5bf-61c3-3670-8418-d9212f1cf031
-[00:00:26] [Server thread/INFO]: [Mod] kyo_saint joined the game
-[00:00:26] [Server thread/INFO]: kyo_saint[/127.20.147.49:38385] logged in with entity id 16425 at ([minecraft:overworld]-282.91307084451574, 119.49159584185087, 220.88108727051642)
-[00:00:28] [Server thread/INFO]: OPlechStyles issued server command: /kill d7552466-f8ea-448b-83ce-2c8ae8cf0659
-[00:00:28] [Server thread/INFO]: [OPlechStyles: Killed Mannequin]
-[00:00:30] [Server thread/INFO]: kyo_saint lost connection: Disconnected
-[00:00:30] [Server thread/INFO]: [Mod] kyo_saint left the game
-[00:03:07] [Server thread/INFO]: OPlechStyles issued server command: /summon minecraft:mannequin ~ ~ ~ {profile:{name:"PlechStyles"}}
-[00:03:07] [Server thread/INFO]: [OPlechStyles: Summoned new Mannequin]
-[00:03:58] [Server thread/INFO]: OPlechStyles issued server command: /fetchprofile name PlechStyles
-[00:05:27] [Server thread/INFO]: OPlechStyles issued server command: /summon minecraft:mannequin ~ ~ ~ {profile:{name:"PlechStyles"},CustomName:"PlechStyles"}
-[00:05:27] [Server thread/INFO]: [OPlechStyles: Summoned new PlechStyles]
-[00:08:52] [Server thread/INFO]: OPlechStyles issued server command: /dialog show OPlechStyles minecraft:quick_actions
-[00:08:52] [Server thread/INFO]: [OPlechStyles: Displayed dialog to OPlechStyles]
-[00:09:11] [Server thread/INFO]: OPlechStyles issued server command: /dialog show OPlechStyles minecraft:custom_options
-[00:09:11] [Server thread/INFO]: [OPlechStyles: Displayed dialog to OPlechStyles]
-[00:09:37] [Server thread/INFO]: OPlechStyles issued server command: /tp cde71879-57ef-48f5-8486-e2ca71488ef8 OPlechStyles
-[00:09:37] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:10:51] [Server thread/INFO]: OPlechStyles issued server command: /effect give cde71879-57ef-48f5-8486-e2ca71488ef8 minecraft:health_boost infinite 255 true
-[00:10:51] [Server thread/INFO]: [OPlechStyles: Applied effect Health Boost to PlechStyles]
-[00:10:56] [Server thread/INFO]: [OPlechStyles: Set own game mode to Survival Mode]
-[00:11:03] [Server thread/INFO]: Named entity Mannequin['PlechStyles'/16860, uuid='cde71879-57ef-48f5-8486-e2ca71488ef8', l='ServerLevel[world]', x=1.90, y=-5.00, z=1.35, cpos=[0, 0], tl=6720, v=true] died: PlechStyles was speared by OPlechStyles
-[00:11:04] [Server thread/INFO]: [OPlechStyles: Set own game mode to Creative Mode]
-[00:11:09] [Server thread/INFO]: OPlechStyles issued server command: /summon minecraft:mannequin ~ ~ ~ {profile:{name:"PlechStyles"},CustomName:"PlechStyles"}
-[00:11:09] [Server thread/INFO]: [OPlechStyles: Summoned new PlechStyles]
-[00:11:14] [Async Chat Thread - #20/INFO]: [Not Secure] <Xautral> bill nye the cience gu
-[00:11:16] [Async Chat Thread - #20/INFO]: [Not Secure] <Xautral> bill nye the cience guy
-[00:11:23] [Async Chat Thread - #20/INFO]: [Not Secure] <OPlechStyles> q
-[00:11:47] [Server thread/INFO]: OPlechStyles issued server command: /effect give 17250acb-3e67-4bee-a10e-eac53d7a7420 minecraft:health_boost infinite 255 true
-[00:11:47] [Server thread/INFO]: [OPlechStyles: Applied effect Health Boost to PlechStyles]
-[00:11:57] [Server thread/INFO]: OPlechStyles issued server command: /effect give 17250acb-3e67-4bee-a10e-eac53d7a7420 minecraft:regeneration infinite 255 true
-[00:11:57] [Server thread/INFO]: [OPlechStyles: Applied effect Regeneration to PlechStyles]
-[00:11:58] [Server thread/INFO]: [OPlechStyles: Set own game mode to Survival Mode]
-[00:12:01] [Server thread/INFO]: [OPlechStyles: Set own game mode to Creative Mode]
-[00:13:00] [Server thread/INFO]: OPlechStyles issued server command: /enchant OPlechStyles minecraft:wind_burst
-[00:13:00] [Server thread/INFO]: [OPlechStyles: Applied enchantment Wind Burst I to OPlechStyles's item]
-[00:13:09] [Server thread/INFO]: OPlechStyles issued server command: /enchant OPlechStyles minecraft:wind_burst 3
-[00:13:09] [Server thread/INFO]: [OPlechStyles: Applied enchantment Wind Burst III to OPlechStyles's item]
-[00:13:41] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420
-[00:13:41] [Server thread/INFO]: [OPlechStyles: Teleported OPlechStyles to PlechStyles]
-[00:13:43] [Server thread/INFO]: [OPlechStyles: Set own game mode to Spectator Mode]
-[00:13:56] [Server thread/INFO]: [OPlechStyles: Set own game mode to Creative Mode]
-[00:14:01] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:14:01] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:14:02] [User Authenticator #48/INFO]: UUID of player itz_gan is ca1bc987-e6c9-3259-9306-9c250204f71d
-[00:14:08] [Server thread/INFO]: [Flame Horde] itz_gan joined the game
-[00:14:08] [Server thread/INFO]: itz_gan[/127.253.182.203:47623] logged in with entity id 17644 at ([minecraft:overworld]-3578.300000011921, 79.0, 4651.300000011921)
-[00:14:13] [Server thread/INFO]: [OPlechStyles: Set own game mode to Spectator Mode]
-[00:14:21] [Async Chat Thread - #22/INFO]: [Not Secure] <Xautral> bill nye the cience guy
-[00:14:25] [Server thread/INFO]: OPlechStyles issued server command: /tp OPlechStyles itz_gan
-[00:14:25] [Server thread/INFO]: [OPlechStyles: Teleported OPlechStyles to [Flame Horde] itz_gan]
-[00:14:31] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:14:31] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:14:44] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:14:44] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:15:10] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:15:10] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:15:15] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:15:15] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:15:16] [Async Chat Thread - #22/INFO]: [Not Secure] <itz_gan> vino papi
-[00:15:24] [Async Chat Thread - #23/INFO]: [Not Secure] <OPlechStyles> mira a tu lado
-[00:15:25] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> bill nye the cience guy
-[00:15:30] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[00:15:30] [Server thread/INFO]: [Xautral: Set own game mode to Spectator Mode]
-[00:15:51] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[00:15:56] [Server thread/INFO]: [Xautral: Set own game mode to Spectator Mode]
-[00:15:57] [Async Chat Thread - #23/INFO]: [Not Secure] <OPlechStyles> cuidao con los aldeanos
-[00:16:04] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> oye itz_gan
-[00:16:04] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> murio kyo
-[00:16:07] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> dime
-[00:16:09] [Async Chat Thread - #23/INFO]: [Not Secure] <OPlechStyles> puedes practicar pvp con el wey
-[00:16:09] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> anuncia que haré a los minimanes
-[00:16:11] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> anuncia que haré a los minimanes
-[00:16:11] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> anuncia que haré a los minimanes
-[00:16:12] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:16:12] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:16:14] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> son como esclavos
-[00:16:19] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> los secuestras y estos te dan objetos
-[00:16:21] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:16:21] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:16:23] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> bueno
-[00:16:24] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> minerales
-[00:16:25] [Async Chat Thread - #22/INFO]: [Not Secure] <itz_gan> ostia
-[00:16:27] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:16:27] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:16:29] [Async Chat Thread - #22/INFO]: [Not Secure] <Xautral> dependiendo la moneda de tu nacion
-[00:16:30] [Server thread/INFO]: [OPlechStyles: Set own game mode to Creative Mode]
-[00:16:36] [Async Chat Thread - #22/INFO]: [Not Secure] <Xautral> plech fue el primero en tener uno
-[00:16:37] [Server thread/INFO]: Xautral issued server command: /tp 0 0 0
-[00:16:37] [Server thread/INFO]: [Xautral: Teleported Xautral to 0.500000, 0.000000, 0.500000]
-[00:16:38] [Async Chat Thread - #22/INFO]: [Not Secure] <itz_gan> la esmeralda no??
-[00:16:38] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[00:16:43] [Async Chat Thread - #22/INFO]: [Not Secure] <Xautral> en tu caso si
-[00:16:53] [Async Chat Thread - #22/INFO]: [Not Secure] <itz_gan> pero
-[00:17:02] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> seguimos siendo los mas ricos??
-[00:17:35] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> xau tp
-[00:17:38] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> ay negocios
-[00:18:03] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> xau
-[00:18:06] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> xau
-[00:18:15] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:18:15] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:18:15] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> wapo ven
-[00:18:21] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> que pasó itz_gan
-[00:18:24] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> pues no es por decirles
-[00:18:27] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> tp hablemos de negocios
-[00:18:29] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> pero riqueza armamentaria si
-[00:18:34] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:18:34] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:18:37] [Async Chat Thread - #22/INFO]: [Not Secure] <Xautral> espera itz_gan deja lo programo
-[00:18:38] [Async Chat Thread - #22/INFO]: [Not Secure] <itz_gan> y en eco?
-[00:18:40] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:18:40] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:18:43] [Async Chat Thread - #22/INFO]: [Not Secure] <Xautral> en economía es plechy
-[00:18:48] [Async Chat Thread - #22/INFO]: [Not Secure] <OPlechStyles> jejeje
-[00:18:48] [Async Chat Thread - #22/INFO]: [Not Secure] <itz_gan> q tienes plech
-[00:18:52] [Async Chat Thread - #22/INFO]: [Not Secure] <Xautral> no mames
-[00:18:58] [Async Chat Thread - #22/INFO]: [Not Secure] <Xautral> gasto yo creo el 25% de sus ventas en pura xp
-[00:19:03] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> yo tengo 5 stacks de bloques de esmeralda:v
-[00:19:08] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> y fire 8
-[00:19:09] [Async Chat Thread - #23/INFO]: [Not Secure] <OPlechStyles> aun me queda mucho xautral
-[00:19:10] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> ese cabron tiene ya para una shulker
-[00:19:17] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> alavrg
-[00:19:20] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> fuera de pedo para un trade me lleno todo el cofre con esmeralda y ya bloques
-[00:19:27] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> ese wey hiba a dejar seco el creativo
-[00:19:37] [Server thread/INFO]: OPlechStyles issued server command: /summon minecraft:mannequin ~ ~ ~ {profile:{name:"PlechStyles"},CustomName:"PlechStyles"}
-[00:19:37] [Server thread/INFO]: [OPlechStyles: Summoned new PlechStyles]
-[00:19:37] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> bro de dónde sacaste tanto?
-[00:19:50] [Async Chat Thread - #23/INFO]: [Not Secure] <OPlechStyles> talando y zombificando a los de los palos
-[00:19:56] [Async Chat Thread - #23/INFO]: [Not Secure] <OPlechStyles> asi me dan descuentos
-[00:20:10] [Server thread/INFO]: OPlechStyles issued server command: /tp 10a4a569-1329-4ce2-b228-e0aabdff54b1 OPlechStyles
-[00:20:10] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:20:10] [Server thread/INFO]: Xautral issued server command: /scoreboard objectives add minispawn minecraft.custom:minecraft.total_world_time
-[00:20:10] [Server thread/INFO]: [Xautral: Created new objective [minispawn]]
-[00:20:14] [Server thread/INFO]: OPlechStyles issued server command: /tp 10a4a569-1329-4ce2-b228-e0aabdff54b1 OPlechStyles
-[00:20:14] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:20:22] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:20:22] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:20:25] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> ni modo tienes 500 aldeanos oq vrg
-[00:20:28] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:20:28] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:20:33] [Server thread/INFO]: Xautral issued server command: /fill ~5 ~5 ~5 ~-5 ~-5 ~-5
-[00:20:37] [Server thread/INFO]: Xautral issued server command: /fill ~5 ~5 ~5 ~-5 ~-5 ~-5 light
-[00:20:37] [Server thread/INFO]: [Xautral: Successfully filled 1331 block(s)]
-[00:20:50] [Server thread/INFO]: Xautral issued server command: /fill -5 4 9
-[00:20:56] [Server thread/INFO]: Xautral issued server command: /fill -5 4 9 5 -6 6 stone
-[00:20:56] [Server thread/INFO]: [Xautral: Successfully filled 482 block(s)]
-[00:20:57] [Server thread/INFO]: [Xautral: Set own game mode to Spectator Mode]
-[00:20:59] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> saca esos bichos
-[00:21:00] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[00:21:20] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> plech
-[00:21:30] [Async Chat Thread - #23/INFO]: [Not Secure] <OPlechStyles> si_
-[00:21:30] [Server thread/INFO]: Named entity Mannequin['PlechStyles'/18905, uuid='10a4a569-1329-4ce2-b228-e0aabdff54b1', l='ServerLevel[world]', x=-3639.71, y=57.00, z=4619.77, cpos=[-228, 288], tl=2248, v=true] died: PlechStyles drowned
-[00:21:30] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> te doy netherite por esmeraldas
-[00:21:42] [Async Chat Thread - #23/INFO]: [Not Secure] <OPlechStyles> nah toy bn ntp
-[00:21:51] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> carnal
-[00:21:53] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> ijole
-[00:21:56] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> nochts?
-[00:22:05] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> me recuerda al meme de bill cipher de:
-[00:22:08] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> TE DARÉ LO QUE SEA
-[00:22:09] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> DINERO
-[00:22:10] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> FAMA
-[00:22:11] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> PODER INFINITO
-[00:22:25] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> justo eso tengo para ofrecer menos fama
-[00:22:38] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> OPlechStyles nochts?
-[00:22:40] [Async Chat Thread - #23/INFO]: [Not Secure] <OPlechStyles> ora q poder infinito
-[00:22:41] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> kits?
-[00:22:43] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> mazos?
-[00:22:52] [Async Chat Thread - #23/INFO]: [Not Secure] <OPlechStyles> una mamada y jalo
-[00:22:55] [Async Chat Thread - #23/INFO]: [Not Secure] <OPlechStyles> no mentira
-[00:22:56] [Async Chat Thread - #23/INFO]: [Not Secure] <OPlechStyles> xd
-[00:23:01] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> :(
-[00:23:17] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> q pides pos
-[00:23:30] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> Pero de cuantos stacks hablamos de esmew q tienes
-[00:23:52] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> responde weon
-[00:23:57] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> que
-[00:24:00] [Async Chat Thread - #23/INFO]: [Not Secure] <OPlechStyles> solo dire
-[00:24:01] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> deja al npc tranqulo xd
-[00:24:02] [Async Chat Thread - #23/INFO]: [Not Secure] <OPlechStyles> si
-[00:24:05] [Server thread/INFO]: Xautral issued server command: /tp itz_gan
-[00:24:05] [Server thread/INFO]: [Xautral: Teleported Xautral to [Flame Horde] itz_gan]
-[00:24:10] [Async Chat Thread - #23/INFO]: [Not Secure] <itz_gan> ven xau
-[00:24:13] [Async Chat Thread - #23/INFO]: [Not Secure] <OPlechStyles> pq no quiero raideos
-[00:24:57] [Server thread/INFO]: itz_gan lost connection: Disconnected
-[00:24:57] [Server thread/INFO]: [Flame Horde] itz_gan left the game
-[00:25:02] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> pendejo
-[00:25:09] [Server thread/INFO]: Xautral issued server command: /kill @e[type=arrow]
-[00:25:09] [Server thread/INFO]: [Xautral: Killed 2547 entities]
-[00:25:24] [Server thread/INFO]: OPlechStyles issued server command: /inv Xautral
-[00:25:42] [Server thread/INFO]: Xautral issued server command: /kill @e[type=arrow]
-[00:25:42] [Server thread/INFO]: [Xautral: Killed 5309 entities]
-[00:25:43] [Server thread/INFO]: Xautral issued server command: /kill @e[type=arrow]
-[00:25:45] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> no
-[00:25:47] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> que causa mucho la
-[00:25:47] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> que causa mucho lag
-[00:26:09] [Async Chat Thread - #23/INFO]: [Not Secure] <OPlechStyles> me bajo de 1000 estables a 144 la mamada esa
-[00:26:19] [Server thread/INFO]: Xautral issued server command: /kill @e[type=arrow]
-[00:26:19] [Server thread/INFO]: [Xautral: Killed 1080 entities]
-[00:26:20] [Server thread/INFO]: OPlechStyles issued server command: /inv Xautral
-[00:26:29] [Server thread/INFO]: Xautral issued server command: /kill @e[type=arrow]
-[00:26:29] [Server thread/INFO]: [Xautral: Killed 534 entities]
-[00:26:42] [Server thread/INFO]: Xautral issued server command: /kill @e[type=arrow]
-[00:26:42] [Server thread/INFO]: [Xautral: Killed 1270 entities]
-[00:26:44] [Async Chat Thread - #23/INFO]: [Not Secure] <Xautral> es bellísimo
-[00:26:48] [Server thread/INFO]: Xautral issued server command: /tp p
-[00:26:49] [Server thread/INFO]: Xautral issued server command: /tp OPlechStyles
-[00:26:49] [Server thread/INFO]: [Xautral: Teleported Xautral to OPlechStyles]
-[00:26:55] [Server thread/INFO]: OPlechStyles issued server command: /kill @e[type=minecraft:arrow]
-[00:26:55] [Server thread/INFO]: [OPlechStyles: Killed 551 entities]
-[00:27:10] [Server thread/INFO]: Xautral issued server command: /kill @e[type=arrow]
-[00:27:10] [Server thread/INFO]: [Xautral: Killed 1178 entities]
-[00:27:18] [Server thread/INFO]: Xautral issued server command: /kill @e[type=arrow]
-[00:27:18] [Server thread/INFO]: [Xautral: Killed 1640 entities]
-[00:27:27] [User Authenticator #49/INFO]: UUID of player itz_gan is ca1bc987-e6c9-3259-9306-9c250204f71d
-[00:27:30] [Server thread/INFO]: OPlechStyles issued server command: /kill @e[type=minecraft:arrow]
-[00:27:30] [Server thread/INFO]: [OPlechStyles: Killed 4656 entities]
-[00:27:31] [Server thread/INFO]: Xautral issued server command: /kill @e[type=arrow]
-[00:27:32] [Server thread/INFO]: Xautral issued server command: /kill @e[type=arrow]
-[00:27:33] [Server thread/INFO]: [Flame Horde] itz_gan joined the game
-[00:27:33] [Server thread/INFO]: itz_gan[/127.253.182.203:51403] logged in with entity id 37037 at ([minecraft:overworld]-3633.890706330872, 71.0, 4612.589067417515)
-[00:27:35] [Server thread/INFO]: Xautral issued server command: /tp it
-[00:27:36] [Server thread/INFO]: Xautral issued server command: /tp itz_gan
-[00:27:36] [Server thread/INFO]: [Xautral: Teleported Xautral to [Flame Horde] itz_gan]
-[00:27:53] [Server thread/INFO]: Xautral issued server command: /tp itz_gant
-[00:27:53] [Server thread/INFO]: OPlechStyles issued server command: /kill @e[type=minecraft:arrow]
-[00:27:53] [Server thread/INFO]: [OPlechStyles: Killed 2608 entities]
-[00:27:59] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> see va a salir
-[00:28:02] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> cuanto apuestas
-[00:28:03] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> mis fps
-[00:28:08] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> ya
-[00:28:10] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> deja
-[00:28:10] [Async Chat Thread - #25/INFO]: [Not Secure] <OPlechStyles> aver
-[00:28:13] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> xau
-[00:28:15] [Server thread/INFO]: Xautral issued server command: /kill @e[type=arrow]
-[00:28:15] [Server thread/INFO]: [Xautral: Killed 96 entities]
-[00:28:21] [Server thread/INFO]: Xautral issued server command: /kill @e[type=arrow]
-[00:28:21] [Server thread/INFO]: [Xautral: Killed 58 entities]
-[00:28:21] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> dejen el arcl
-[00:28:22] [Server thread/INFO]: OPlechStyles issued server command: /kill @e[type=minecraft:arrow]
-[00:28:23] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> que quieres itz_gan
-[00:28:31] [Server thread/INFO]: Villager Villager['Villager'/17714, uuid='1c1d19ba-e176-450c-b016-79bc60329462', l='ServerLevel[world]', x=-3563.94, y=74.00, z=4623.00, cpos=[-223, 288], tl=17247, v=true] died, message: 'Villager was slain by Husk'
-[00:28:45] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> déjame ver q buscaba
-[00:28:56] [Server thread/INFO]: Xautral issued server command: /kill @e[type=arrow]
-[00:28:56] [Server thread/INFO]: [Xautral: Killed 291 entities]
-[00:28:58] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> bro dejen el arcoo
-[00:29:07] [Server thread/INFO]: Xautral issued server command: /kill @e[type=arrow]
-[00:29:07] [Server thread/INFO]: [Xautral: Killed 1010 entities]
-[00:29:07] [Async Chat Thread - #25/INFO]: [Not Secure] <OPlechStyles> esq se ve hermoso
-[00:29:13] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> celestial
-[00:29:14] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> a
-[00:29:15] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> magnifico
-[00:29:17] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> mágico
-[00:29:21] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> buscaba multi shot 5
-[00:29:24] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> QUE
-[00:29:33] [Server thread/INFO]: Xautral issued server command: /kill @e[type=arrow]
-[00:29:33] [Server thread/INFO]: [Xautral: Killed 93 entities]
-[00:29:35] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> BASTA PLECH
-[00:29:41] [Async Chat Thread - #25/INFO]: [Not Secure] <OPlechStyles> yo no fui
-[00:29:45] [Server thread/INFO]: Xautral issued server command: /ie enchant multishot 5
-[00:29:50] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> multi shoot 5 infinidad
-[00:29:51] [Server thread/INFO]: OPlechStyles issued server command: /enchant OPlechStyles minecraft:multishot 5
-[00:29:52] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> esta es tu mamada de multishot 5
-[00:29:53] [Server thread/INFO]: OPlechStyles issued server command: /enchant OPlechStyles minecraft:multishot 1
-[00:29:53] [Server thread/INFO]: [OPlechStyles: Applied enchantment Multishot to OPlechStyles's item]
-[00:29:56] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> unbreaking 3
-[00:29:56] [Server thread/INFO]: [Xautral: Set own game mode to Survival Mode]
-[00:29:56] [Server thread/INFO]: OPlechStyles has made the advancement [Ol' Betsy]
-[00:29:58] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[00:30:05] [Server thread/INFO]: Xautral issued server command: /kill @e[type=#arrows]
-[00:30:05] [Server thread/INFO]: [Xautral: Killed 1216 entities]
-[00:30:09] [Async Chat Thread - #25/INFO]: [Not Secure] <OPlechStyles> A LA VERGA LAS FLECHAS ESAS CON MULTISHOT
-[00:30:09] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> no wey si te mamaste
-[00:30:10] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> deja e
-[00:30:22] [Server thread/INFO]: Xautral issued server command: /ie enchant multishot 5
-[00:30:28] [Async Chat Thread - #25/INFO]: [Not Secure] <OPlechStyles> USA LAS BULLET HELL
-[00:30:31] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> no wey
-[00:30:32] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> se me traba
-[00:30:34] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> cuanto pides xau
-[00:30:41] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> por las bulelt hell o por esto?
-[00:30:49] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> deja esa mrd
-[00:30:53] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> por los enchants q dije
-[00:30:57] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> es que quieres un puto multishot
-[00:30:58] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> no existe
-[00:31:00] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> es que quieres un puto multishot 5
-[00:31:03] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> no existe multishot 5
-[00:31:10] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> como qno?
-[00:31:14] [Async Chat Thread - #25/INFO]: [Not Secure] <OPlechStyles> seria muy op y custom
-[00:31:24] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> entonces como es el enchant este
-[00:31:29] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> cual?
-[00:31:31] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> de las flechas esas
-[00:31:34] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> elq hace q dispare michss flechas la ballesta
-[00:31:40] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> multishot no?
-[00:31:44] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> pos si
-[00:31:45] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> o hablas de esa que hacen patrones chingones
-[00:31:51] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> eso no
-[00:31:59] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> multishot 4 es el max?
-[00:31:59] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> siw ey pero solo hay 1 nivel de multishot
-[00:32:01] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> CABRON
-[00:32:04] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> NO EXISTE MULTISHOT 5
-[00:32:05] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> NO EXISTE MULTISHOT 4
-[00:32:11] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> p
-[00:32:13] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> OPlechStyles
-[00:32:18] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> como ves a este morro con asperger
-[00:32:32] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:wind_burst 3
-[00:32:36] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> se nota q solo juego srvs pvp?
-[00:32:43] [Server thread/INFO]: Xautral issued server command: /ie enchant wind_burst 3
-[00:32:54] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> se nota que fumas moho
-[00:33:16] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> bueno pos un tridente con el enchar q te impulsa en el agua
-[00:33:41] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> al nivel 3
-[00:34:18] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> responde xau
-[00:34:23] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> que
-[00:34:33] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> sabes cuál es?
-[00:34:36] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> riptide?
-[00:34:44] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> sisi
-[00:34:50] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> RIPTIDE 3?
-[00:34:55] [Server thread/INFO]: OPlechStyles issued server command: /give @s minecraft:crossbow[enchantments={multishot:5}]
-[00:34:55] [Server thread/INFO]: [OPlechStyles: Gave 1 [Crossbow] to OPlechStyles]
-[00:35:10] [Server thread/INFO]: itz_gan was kicked due to keepalive timeout!
-[00:35:10] [Server thread/INFO]: itz_gan lost connection: Timed out
-[00:35:10] [Server thread/INFO]: itz_gan left the game
-[00:35:13] [Async Chat Thread - #24/INFO]: [Not Secure] <OPlechStyles> mira xau
-[00:35:17] [Async Chat Thread - #24/INFO]: [Not Secure] <OPlechStyles> tiene multishot 5
-[00:35:19] [User Authenticator #50/INFO]: UUID of player itz_gan is ca1bc987-e6c9-3259-9306-9c250204f71d
-[00:35:22] [Server thread/INFO]: [Flame Horde] itz_gan joined the game
-[00:35:22] [Server thread/INFO]: itz_gan[/127.253.182.203:45213] logged in with entity id 45906 at ([minecraft:overworld]-3635.163434630746, 72.0, 4627.362709783162)
-[00:35:28] [Async Chat Thread - #24/INFO]: [Not Secure] <OPlechStyles> toma
-[00:35:44] [Server thread/INFO]: OPlechStyles issued server command: /give Xautral minecraft:crossbow[enchantments={multishot:5}]
-[00:35:44] [Server thread/INFO]: [OPlechStyles: Gave 1 [Crossbow] to Xautral]
-[00:35:51] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> quiero un tridente con riptide 3 repa y unbreaking 3
-[00:35:59] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> cuanto pides xau
-[00:36:06] [Async Chat Thread - #24/INFO]: [Not Secure] <OPlechStyles> itz_gan mira esta tiene multishot 5
-[00:36:11] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> si vi
-[00:36:22] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> a ya se q queria yo
-[00:36:26] [Server thread/INFO]: Xautral issued server command: /plugins
-[00:36:31] [Server thread/INFO]: Xautral issued server command: /openender itz_gan
-[00:36:32] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> era uno de carga rapida algo asi
-[00:36:39] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:36:39] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:36:41] [Server thread/INFO]: OPlechStyles has made the advancement [Take Aim]
-[00:36:44] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> quick charge
-[00:36:47] [Server thread/INFO]: Xautral issued server command: /inv itz_gan
-[00:36:48] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> carga rapido la ballesta
-[00:36:50] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> sisi
-[00:36:53] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> te pido almenos 64 desmeraldas
-[00:36:57] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> bro
-[00:37:02] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> priemro el tridente
-[00:37:06] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> poreso
-[00:37:08] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> el tridente 64
-[00:37:13] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> Super Tridente 64
-[00:37:16] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> con todo los enchants?
-[00:37:22] [Async Chat Thread - #24/INFO]: [Not Secure] <OPlechStyles> que pasaria si me pongo wind esa wea 255 en una maza
-[00:37:24] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> osea losq te pedi
-[00:37:28] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> sales en chinga
-[00:37:32] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> itz_gan haber
-[00:37:33] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> repasemos
-[00:37:35] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> OPlechStyles se bugea
-[00:37:35] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> que me pediste?
-[00:37:49] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> tridente riptide 3 repa unbreaking
-[00:37:58] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> unbreaking 3
-[00:38:20] [Server thread/INFO]: OPlechStyles issued server command: /give Xautral minecraft:mace[enchantments={wind_burst:255}]
-[00:38:20] [Server thread/INFO]: [OPlechStyles: Gave 1 [Mace] to Xautral]
-[00:38:20] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> dale we
-[00:38:25] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> deja de boludear
-[00:38:28] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> ya
-[00:38:30] [Server thread/INFO]: OPlechStyles issued server command: /give OPlechStyles minecraft:mace[enchantments={wind_burst:255}]
-[00:38:30] [Server thread/INFO]: [OPlechStyles: Gave 1 [Mace] to OPlechStyles]
-[00:38:33] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> del tridente sería 64 esmeraldas
-[00:38:39] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> 58
-[00:38:40] [Server thread/WARN]: Xautral moved too quickly! -25.43988352813585,0.0,-8.036759679999705
-[00:38:40] [Server thread/WARN]: OPlechStyles moved too quickly! 0.0017090886894948198,90.41001190248879,0.002868827443307964
-[00:38:45] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> 58 entones
-[00:38:51] [Server thread/WARN]: OPlechStyles moved too quickly! 0.0,90.4100119024888,0.0
-[00:38:52] [Server thread/WARN]: Xautral moved too quickly! 0.0,90.4100119024888,0.0
-[00:38:52] [Server thread/WARN]: OPlechStyles moved too quickly! 8.72153798447971,-0.3447760047273647,-28.751639378930122
-[00:38:55] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> no manches
-[00:38:59] [Server thread/WARN]: Xautral moved too quickly! 0.0,90.41001190248882,0.0
-[00:38:59] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:38:59] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:39:04] [Server thread/WARN]: OPlechStyles moved too quickly! -0.02392573610495674,90.4100119024888,0.05040958480913105
-[00:39:09] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:39:09] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:39:11] [Server thread/WARN]: OPlechStyles moved too quickly! -0.03515839589817915,90.4100119024888,0.03698956235166406
-[00:39:13] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:39:13] [Server thread/INFO]: [OPlechStyles: Teleported PlechStyles to OPlechStyles]
-[00:39:14] [Server thread/INFO]: Xautral issued server command: /ie enchant wind_burst 200
-[00:39:15] [Server thread/WARN]: Xautral moved too quickly! 0.042727217237370496,71.1600119024888,-0.0659830311906262
-[00:39:19] [Server thread/INFO]: Xautral issued server command: /ie enchant wind_burst 20
-[00:39:20] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> tp tonce
-[00:39:28] [Server thread/INFO]: Xautral issued server command: /ie enchant density 255
-[00:39:34] [Server thread/INFO]: Named entity Mannequin['PlechStyles'/17335, uuid='17250acb-3e67-4bee-a10e-eac53d7a7420', l='ServerLevel[world]', x=-3638.70, y=63.00, z=4566.70, cpos=[-228, 285], tl=34102, v=true] died: PlechStyles was smashed by Xautral
-[00:39:34] [Server thread/INFO]: Xautral has completed the challenge [Over-Overkill]
-[00:39:44] [Server thread/INFO]: Xautral issued server command: /ie enchant density 255545
-[00:39:47] [Server thread/INFO]: OPlechStyles issued server command: /give Xautral minecraft:crossbow[enchantments={multishot:255}]
-[00:39:47] [Server thread/INFO]: [OPlechStyles: Gave 1 [Crossbow] to Xautral]
-[00:39:49] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> toma
-[00:39:57] [Server thread/INFO]: OPlechStyles issued server command: /give OPlechStyles minecraft:crossbow[enchantments={multishot:255}]
-[00:39:57] [Server thread/INFO]: [OPlechStyles: Gave 1 [Crossbow] to OPlechStyles]
-[00:40:06] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> toma
-[00:40:13] [Server thread/INFO]: Xautral issued server command: /ie enchant breach 255
-[00:40:13] [User Authenticator #51/INFO]: UUID of player kyo_saint is a8c8e5bf-61c3-3670-8418-d9212f1cf031
-[00:40:14] [Server thread/INFO]: [Mod] kyo_saint joined the game
-[00:40:14] [Server thread/INFO]: kyo_saint[/127.20.147.49:41201] logged in with entity id 46675 at ([minecraft:overworld]-282.91307084451574, 119.49159584185087, 220.88108727051642)
-[00:40:18] [Server thread/INFO]: Xautral issued server command: /kill @e[type=#arrows]
-[00:40:18] [Server thread/INFO]: [Xautral: Killed 121 entities]
-[00:40:20] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> kyo qn te mato
-[00:40:23] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> yo
-[00:40:26] [Async Chat Thread - #24/INFO]: [Not Secure] <kyo_saint> me mori a lo pendejo
-[00:40:30] [Async Chat Thread - #24/INFO]: [Not Secure] <kyo_saint> con mi elytra
-[00:40:31] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> esew
-[00:40:34] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Creative Mode]
-[00:40:34] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> q dawn
-[00:40:34] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:riptide 3
-[00:40:34] [Server thread/INFO]: [Xautral: Applied enchantment Riptide III to Xautral's item]
-[00:40:38] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:unbreaking 3
-[00:40:38] [Server thread/INFO]: [Xautral: Applied enchantment Unbreaking III to Xautral's item]
-[00:40:40] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> ni yo soy tan dawn
-[00:40:41] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:mending
-[00:40:41] [Server thread/INFO]: [Xautral: Applied enchantment Mending to Xautral's item]
-[00:40:45] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> popeo solo wn
-[00:40:51] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> dame
-[00:40:52] [Async Chat Thread - #25/INFO]: [Not Secure] <kyo_saint> tenia mi tridente en la otra mano xd
-[00:40:56] [Server thread/INFO]: Xautral issued server command: /tp OPlechStyles
-[00:40:56] [Server thread/INFO]: [Xautral: Teleported Xautral to OPlechStyles]
-[00:40:58] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> xdd
-[00:41:02] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Spectator Mode]
-[00:41:03] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> dios que bello
-[00:41:03] [Async Chat Thread - #25/INFO]: [Not Secure] <itz_gan> algo mas xau
-[00:41:07] [Server thread/INFO]: Xautral issued server command: /kill @e[type=#arrows]
-[00:41:07] [Server thread/INFO]: [Xautral: Killed 238 entities]
-[00:41:09] [Async Chat Thread - #25/INFO]: [Not Secure] <Xautral> que
-[00:41:11] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Creative Mode]
-[00:41:24] [Async Chat Thread - #25/INFO]: [Not Secure] <kyo_saint> joda me suiicide porq no habia nadie
-[00:41:26] [Server thread/INFO]: OPlechStyles issued server command: /tp 17250acb-3e67-4bee-a10e-eac53d7a7420 OPlechStyles
-[00:41:28] [Server thread/INFO]: Xautral issued server command: /tp @e[type=minecraft:mannequin] Xautral
-[00:41:33] [Server thread/INFO]: Xautral issued server command: /summon minecraft:mannequin
-[00:41:33] [Server thread/INFO]: [Xautral: Summoned new Mannequin]
-[00:41:39] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> ballesta quick charge al max multishot al max y meding
-[00:41:39] [Server thread/INFO]: Xautral issued server command: /effect give 740d9704-6775-45c1-b1bd-e26202b52f48 minecraft:resistance infinite 255 true
-[00:41:41] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> tPENDEJO
-[00:41:46] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> LE ESTABA PIENDO INMORTALIDAD
-[00:41:47] [Server thread/INFO]: kyo_saint issued server command: /summon minecraft:mannequin
-[00:41:47] [Server thread/INFO]: [[Mod] kyo_saint: Summoned new Mannequin]
-[00:41:53] [Server thread/INFO]: OPlechStyles issued server command: /summon minecraft:mannequin ~ ~ ~ {profile:{name:"PlechStyles"},CustomName:"PlechStyles"}
-[00:41:53] [Server thread/INFO]: [OPlechStyles: Summoned new PlechStyles]
-[00:41:54] [Server thread/INFO]: Xautral issued server command: /effect give 38a803af-e2db-483a-b4c4-ab810b7edea0 minecraft:resistance infinite 255 true
-[00:41:54] [Server thread/INFO]: [Xautral: Applied effect Resistance to Mannequin]
-[00:41:56] [Server thread/INFO]: Xautral issued server command: /effect give 38a803af-e2db-483a-b4c4-ab810b7edea0 minecraft:resistance infinite 255 true
-[00:41:58] [Server thread/INFO]: Xautral issued server command: /effect give 38a803af-e2db-483a-b4c4-ab810b7edea0 minecraft:resistance infinite 255 true
-[00:42:00] [Server thread/INFO]: Named entity Mannequin['PlechStyles'/47274, uuid='14c490f9-5bd4-4641-86ff-e4acc1eafc49', l='ServerLevel[world]', x=-3648.70, y=67.00, z=4589.57, cpos=[-229, 286], tl=142, v=true] died: PlechStyles was smashed by [Mod] kyo_saint
-[00:42:05] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> batas we
-[00:42:10] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Survival Mode]
-[00:42:11] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> estoy negociando
-[00:42:14] [Server thread/INFO]: [Mod] kyo_saint fell from a high place
-[00:42:14] [Server thread/INFO]: kyo_saint lost connection: You are banned from this server
-[00:42:14] [Server thread/INFO]: kyo_saint left the game
-[00:42:17] [Server thread/INFO]: Xautral issued server command: /pardon kyo_saint
-[00:42:17] [Server thread/INFO]: [Xautral: Unbanned kyo_saint]
-[00:42:18] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> JAJAJA
-[00:42:18] [User Authenticator #52/INFO]: UUID of player kyo_saint is a8c8e5bf-61c3-3670-8418-d9212f1cf031
-[00:42:19] [Server thread/INFO]: [Mod] kyo_saint joined the game
-[00:42:19] [Server thread/INFO]: kyo_saint[/127.20.147.49:60183] logged in with entity id 47355 at ([minecraft:overworld]-3607.300000011921, 64.0, 4571.417962856822)
-[00:42:19] [Async Chat Thread - #26/INFO]: [Not Secure] <OPlechStyles> aver dejen buffeo al plech de bolsillo
-[00:42:21] [Server thread/INFO]: OPlechStyles issued server command: /summon minecraft:mannequin ~ ~ ~ {profile:{name:"PlechStyles"},CustomName:"PlechStyles"}
-[00:42:21] [Server thread/INFO]: [OPlechStyles: Summoned new PlechStyles]
-[00:42:22] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Creative Mode]
-[00:42:24] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Spectator Mode]
-[00:42:26] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Creative Mode]
-[00:42:30] [Server thread/INFO]: OPlechStyles issued server command: /effect give 8f6623a3-7138-46c4-a62e-fd033742869d minecraft:health_boost infinite 255 true
-[00:42:30] [Server thread/INFO]: [OPlechStyles: Applied effect Health Boost to PlechStyles]
-[00:42:38] [Server thread/INFO]: OPlechStyles issued server command: /effect give 8f6623a3-7138-46c4-a62e-fd033742869d minecraft:regeneration infinite 255 true
-[00:42:38] [Server thread/INFO]: [OPlechStyles: Applied effect Regeneration to PlechStyles]
-[00:42:42] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> es muy divertido cuando mueres y sales baenado
-[00:42:47] [Server thread/INFO]: OPlechStyles issued server command: /effect give 8f6623a3-7138-46c4-a62e-fd033742869d minecraft:resistance infinite 255 true
-[00:42:47] [Server thread/INFO]: [OPlechStyles: Applied effect Resistance to PlechStyles]
-[00:42:49] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> JAJAJ
-[00:42:51] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Spectator Mode]
-[00:42:52] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Survival Mode]
-[00:42:58] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> is like
-[00:43:04] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> xau
-[00:43:08] [Async Chat Thread - #24/INFO]: [Not Secure] <OPlechStyles> kyo ten
-[00:43:09] [Server thread/INFO]: kyo_saint issued server command: /effect give kyo_saint minecraft:resistance infinite 255 true
-[00:43:09] [Server thread/INFO]: [[Mod] kyo_saint: Applied effect Resistance to [Mod] kyo_saint]
-[00:43:10] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> cuanto por eso
-[00:43:15] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> de la nada en un trade alguien saca un end crystal y de la nada "You are banned from this server!"
-[00:43:16] [Server thread/WARN]: kyo_saint moved too quickly! 0.0,90.4100119024888,0.0
-[00:43:21] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> shoot
-[00:43:31] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> RESPONDE
-[00:43:33] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint
-[00:43:33] [Server thread/INFO]: [Xautral: Teleported Xautral to [Mod] kyo_saint]
-[00:43:34] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint
-[00:43:34] [Server thread/INFO]: [Xautral: Teleported Xautral to [Mod] kyo_saint]
-[00:43:38] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint
-[00:43:38] [Server thread/INFO]: [Xautral: Teleported Xautral to [Mod] kyo_saint]
-[00:43:38] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> bro no me jodas
-[00:43:42] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> que
-[00:43:45] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> me das mi armor con mis trims
-[00:43:47] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> por que itz_gan?
-[00:43:54] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> no
-[00:43:59] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> si
-[00:44:00] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Spectator Mode]
-[00:44:02] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Survival Mode]
-[00:44:03] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Creative Mode]
-[00:44:03] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> q pides por ballesta con quick charge al max multishot al max y mending
-[00:44:14] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> CABRON QUE SOLO EXISTE UN MULTISHOT
-[00:44:21] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> pos ese we
-[00:44:23] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> y 8 bloques de esmeralda
-[00:44:25] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> por eso dije al mX
-[00:44:28] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> con 64 esmeraldas
-[00:44:32] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> bro
-[00:44:38] [Server thread/INFO]: OPlechStyles issued server command: /tp OPlechStyles kyo_saint
-[00:44:38] [Server thread/INFO]: [OPlechStyles: Teleported OPlechStyles to [Mod] kyo_saint]
-[00:44:38] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> eso es junto a la promocion de francotirador
-[00:44:43] [Async Chat Thread - #26/INFO]: [Not Secure] <OPlechStyles> kyo mira
-[00:44:43] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> si lo quieres así solo solo 8 con 48
-[00:44:44] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Adventure Mode]
-[00:44:45] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> es mas fácil conseguir el tridente q tengo aq esa ballesta
-[00:44:58] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> quieres el kit francotirador?
-[00:45:03] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> ave
-[00:45:03] [Server thread/INFO]: kyo_saint issued server command: /tps
-[00:45:05] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> espera
-[00:45:15] [Server thread/INFO]: kyo_saint issued server command: /tps
-[00:45:16] [Server thread/INFO]: kyo_saint issued server command: /tps
-[00:45:17] [Server thread/INFO]: kyo_saint issued server command: /tps
-[00:45:17] [Server thread/INFO]: kyo_saint issued server command: /tps
-[00:45:22] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:quick_charge 3
-[00:45:22] [Server thread/INFO]: [Xautral: Applied enchantment Quick Charge III to Xautral's item]
-[00:45:29] [Async Chat Thread - #26/INFO]: [Not Secure] <OPlechStyles> hace un circulo la wea
-[00:45:29] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> mia fps
-[00:45:31] [Server thread/INFO]: Xautral issued server command: /ie enchant power 5
-[00:45:36] [Server thread/INFO]: Xautral issued server command: /ie enchant punch 5
-[00:45:40] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> mis FOS
-[00:45:41] [Server thread/INFO]: OPlechStyles issued server command: /kill @e[type=minecraft:spectral_arrow]
-[00:45:41] [Server thread/INFO]: [OPlechStyles: Killed 441 entities]
-[00:45:42] [Server thread/INFO]: Xautral issued server command: /kill @e[type=#arrows]
-[00:45:42] [Server thread/INFO]: [Xautral: Killed 64 entities]
-[00:45:47] [Server thread/INFO]: kyo_saint issued server command: /tps
-[00:45:48] [Server thread/INFO]: kyo_saint issued server command: /tps
-[00:45:55] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> vro y los tps sdicen 20 20 20
-[00:45:58] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:mending
-[00:45:58] [Server thread/INFO]: [Xautral: Applied enchantment Mending to Xautral's item]
-[00:46:01] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:unbreaking 3
-[00:46:01] [Server thread/INFO]: [Xautral: Applied enchantment Unbreaking III to Xautral's item]
-[00:46:12] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:piercing 5
-[00:46:13] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:piercing 4
-[00:46:13] [Server thread/INFO]: [Xautral: Applied enchantment Piercing IV to Xautral's item]
-[00:46:15] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> BRO Y MI XP
-[00:46:23] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> nunca mori
-[00:46:29] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> tenia 59 levels
-[00:46:32] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> no lo sé
-[00:46:49] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> quieto negro
-[00:46:55] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> cual negro
-[00:46:58] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> tu
-[00:47:16] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:multishot
-[00:47:17] [Server thread/INFO]: kyo_saint issued server command: /skin set sweetily
-[00:47:20] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> y ahora
-[00:47:21] [Server thread/INFO]: Xautral issued server command: /ie enchant multishot
-[00:47:31] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> xau sea serio con el precio dela ballesta q te dije
-[00:47:34] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> ya voy
-[00:47:43] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> sin resis kyo
-[00:47:50] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> sin res me muero a lo pendejo
-[00:47:57] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> sos mod te unban
-[00:48:21] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> mira
-[00:48:25] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> esta ballest
-[00:48:27] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> pido
-[00:48:34] [Server thread/INFO]: kyo_saint issued server command: /inv Xautral
-[00:48:36] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> mis fpsas
-[00:48:40] [Server thread/INFO]: Xautral issued server command: /inv kyo_saint
-[00:48:42] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> no la toques
-[00:48:44] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> pendejete
-[00:48:48] [Server thread/INFO]: kyo_saint issued server command: /inv itz_gan
-[00:48:51] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> xauu
-[00:48:54] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> dale we
-[00:49:00] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> mira itz_gan
-[00:49:04] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> esta es full maxeada ILEGIT
-[00:49:11] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Creative Mode]
-[00:49:13] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> aver q tiene
-[00:49:18] [Server thread/INFO]: kyo_saint issued server command: /inv itz_gan
-[00:49:19] [Server thread/INFO]: Xautral issued server command: /ie enchant flame
-[00:49:22] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> pasa
-[00:49:27] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> todos los enchatns de arco y ballesta
-[00:49:29] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> y mela quitas
-[00:49:37] [Server thread/INFO]: Xautral issued server command: /inv itz_gan
-[00:49:49] [Server thread/INFO]: Xautral issued server command: /summon minecraft:mannequin
-[00:49:49] [Server thread/INFO]: [Xautral: Summoned new Mannequin]
-[00:49:51] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> quiero esta
-[00:49:53] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> poreso
-[00:49:56] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> menos los enchats de arc
-[00:49:58] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> 8 bloques de esmes y 64 bloque
-[00:50:02] [Server thread/INFO]: kyo_saint issued server command: /inv itz_gan
-[00:50:06] [Server thread/INFO]: kyo_saint was kicked due to keepalive timeout!
-[00:50:06] [Server thread/INFO]: kyo_saint lost connection: Timed out
-[00:50:06] [Server thread/INFO]: kyo_saint left the game
-[00:50:06] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> sin los enchants ilegit sería un básico de 32 esmes
-[00:50:08] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> si. los enchats ilegales
-[00:50:08] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> jajaja
-[00:50:11] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> jajaja
-[00:50:12] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> va
-[00:50:13] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> sin los enchants ilegit sería un básico de 32 esmes
-[00:50:23] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:quick_charge 3
-[00:50:23] [Server thread/INFO]: [Xautral: Applied enchantment Quick Charge III to Xautral's item]
-[00:50:29] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:piercing 5
-[00:50:30] [User Authenticator #53/INFO]: UUID of player kyo_saint is a8c8e5bf-61c3-3670-8418-d9212f1cf031
-[00:50:31] [Server thread/INFO]: [Mod] kyo_saint joined the game
-[00:50:31] [Server thread/INFO]: kyo_saint[/127.20.147.49:47403] logged in with entity id 49057 at ([minecraft:overworld]-3634.2150705632184, 67.1181568706581, 4567.598787635883)
-[00:50:32] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:piercing 5
-[00:50:34] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:piercing 4
-[00:50:34] [Server thread/INFO]: [Xautral: Applied enchantment Piercing IV to Xautral's item]
-[00:50:37] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:mending
-[00:50:37] [Server thread/INFO]: [Xautral: Applied enchantment Mending to Xautral's item]
-[00:50:39] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:unbreaking
-[00:50:39] [Server thread/INFO]: [Xautral: Applied enchantment Unbreaking I to Xautral's item]
-[00:50:55] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:lure 5
-[00:50:56] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:lure 3
-[00:50:57] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> me borre el inv que down
-[00:51:01] [Server thread/INFO]: kyo_saint issued server command: /inv itz_gan
-[00:51:12] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> te daría 2
-[00:51:16] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> uno con piercing y otro multishot
-[00:51:16] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> no?
-[00:51:19] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> to los queires juntos
-[00:51:22] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> pero sería ilegit
-[00:51:28] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> ai
-[00:51:31] [Server thread/INFO]: Xautral issued server command: /ie enchant unbreaking 3
-[00:51:31] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> si
-[00:51:38] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Survival Mode]
-[00:51:43] [Server thread/INFO]: kyo_saint issued server command: /effect clear kyo_saint
-[00:51:43] [Server thread/INFO]: [[Mod] kyo_saint: Removed every effect from [Mod] kyo_saint]
-[00:51:52] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Creative Mode]
-[00:52:09] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> que
-[00:52:12] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> si que
-[00:52:16] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> qsi weon
-[00:52:23] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> ponlos
-[00:52:24] [Server thread/INFO]: Xautral issued server command: /ie enchant unbreaking 3
-[00:52:30] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:mending
-[00:52:30] [Server thread/INFO]: [Xautral: Applied enchantment Mending to Xautral's item]
-[00:52:34] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:quick_charge 5
-[00:52:35] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:quick_charge 3
-[00:52:35] [Server thread/INFO]: [Xautral: Applied enchantment Quick Charge III to Xautral's item]
-[00:52:35] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> OPlechStyles
-[00:52:41] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> te doy usd por esmes
-[00:52:42] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:piercing 5
-[00:52:43] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:piercing 4
-[00:52:43] [Server thread/INFO]: [Xautral: Applied enchantment Piercing IV to Xautral's item]
-[00:52:45] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Survival Mode]
-[00:52:46] [Server thread/INFO]: Xautral issued server command: /ie enchant multishot
-[00:52:57] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> toma
-[00:52:57] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> dale po 1v1
-[00:53:13] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> esta mamada q w
-[00:53:19] [Server thread/INFO]: Villager Villager['Villager'/17734, uuid='742da56a-a6bc-42a5-b1ee-0da4a3b14f3e', l='ServerLevel[world]', x=-3550.84, y=73.00, z=4629.93, cpos=[-222, 289], tl=47009, v=true] died, message: 'Villager was speared by Husk'
-[00:53:19] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> pero
-[00:53:26] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> vas nocht
-[00:53:33] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> me comi 1 sola
-[00:53:33] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Creative Mode]
-[00:53:39] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> sin mazo
-[00:53:41] [User Authenticator #54/INFO]: UUID of player mrsmartypants is 91f38f58-012f-311b-a7be-933f3f89eee0
-[00:53:41] [Server thread/INFO]: OPlechStyles issued server command: /kill @e[type=minecraft:arrow]
-[00:53:41] [Server thread/INFO]: [OPlechStyles: Killed 62 entities]
-[00:53:43] [Server thread/INFO]: [Yugoslavia] mrsmartypants joined the game
-[00:53:43] [Server thread/INFO]: mrsmartypants[/127.135.132.143:58353] logged in with entity id 49486 at ([minecraft:overworld]-4260.300000011921, 67.0, 6909.667290790155)
-[00:53:43] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> ademas xau me esta pegando
-[00:53:44] [Server thread/INFO]: Xautral issued server command: /kill @e[type=#arrows]
-[00:53:44] [Server thread/INFO]: [Xautral: Killed 5400 entities]
-[00:53:45] [Server thread/INFO]: OPlechStyles issued server command: /kill @e[type=minecraft:arrow]
-[00:53:45] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Survival Mode]
-[00:53:49] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> itz_gan las pinches esmeraldas
-[00:53:54] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> toma we dije
-[00:54:00] [Async Chat Thread - #24/INFO]: [Not Secure] <mrsmartypants> hello world
-[00:54:06] [Server thread/INFO]: Xautral issued server command: /tp mrsmartypants
-[00:54:06] [Server thread/INFO]: [Xautral: Teleported Xautral to [Yugoslavia] mrsmartypants]
-[00:54:12] [Async Chat Thread - #24/INFO]: [Not Secure] <mrsmartypants> wsp itz_gan gg on the world cup
-[00:54:15] [Server thread/INFO]: OPlechStyles issued server command: /tp OPlechStyles mrsmartypants
-[00:54:15] [Server thread/INFO]: [OPlechStyles: Teleported OPlechStyles to [Yugoslavia] mrsmartypants]
-[00:54:18] [Async Chat Thread - #24/INFO]: [Not Secure] <mrsmartypants> i feel bad for who lost
-[00:54:19] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> itz_gan
-[00:54:23] [Server thread/INFO]: Xautral issued server command: /inv mrs
-[00:54:24] [Async Chat Thread - #24/INFO]: [Not Secure] <OPlechStyles> hi mrsmartypants
-[00:54:27] [Async Chat Thread - #24/INFO]: [Not Secure] <mrsmartypants> hi
-[00:54:28] [Server thread/INFO]: Xautral issued server command: /inv plechy
-[00:54:34] [Server thread/INFO]: Villager Villager['Weaponsmith'/17693, uuid='c61ac9cb-da7a-480f-a391-e599cbe1ef99', l='ServerLevel[world]', x=-3558.10, y=73.18, z=4618.98, cpos=[-223, 288], tl=48488, v=true] died, message: 'Weaponsmith was speared by Husk'
-[00:54:35] [Async Chat Thread - #24/INFO]: [Not Secure] <OPlechStyles> wanna see something cool_
-[00:54:36] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> hi
-[00:54:40] [Server thread/INFO]: Xautral issued server command: /tp itz_gan
-[00:54:40] [Server thread/INFO]: [Xautral: Teleported Xautral to [Flame Horde] itz_gan]
-[00:54:47] [Async Chat Thread - #24/INFO]: [Not Secure] <mrsmartypants> what is that
-[00:54:52] [Async Chat Thread - #24/INFO]: [Not Secure] <mrsmartypants> oh
-[00:54:58] [Async Chat Thread - #24/INFO]: [Not Secure] <OPlechStyles> multishot 255 on a crossbow
-[00:55:02] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:protection 5
-[00:55:03] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:protection 4
-[00:55:03] [Server thread/INFO]: [Xautral: Applied enchantment Protection IV to Xautral's item]
-[00:55:03] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:protection 4
-[00:55:03] [Server thread/INFO]: [Xautral: Applied enchantment Protection IV to Xautral's item]
-[00:55:04] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:protection 4
-[00:55:04] [Server thread/INFO]: [Xautral: Applied enchantment Protection IV to Xautral's item]
-[00:55:04] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:protection 4
-[00:55:04] [Server thread/INFO]: [Xautral: Applied enchantment Protection IV to Xautral's item]
-[00:55:18] [Async Chat Thread - #24/INFO]: [Not Secure] <mrsmartypants> who has a shop to sell and buy things
-[00:55:20] [Server thread/INFO]: itz_gan lost connection: Disconnected
-[00:55:20] [Server thread/INFO]: [Flame Horde] itz_gan left the game
-[00:55:22] [Async Chat Thread - #24/INFO]: [Not Secure] <kyo_saint> XD
-[00:55:24] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> nothing
-[00:55:32] [Server thread/INFO]: [Xautral: Set own game mode to Survival Mode]
-[00:55:37] [Async Chat Thread - #24/INFO]: [Not Secure] <kyo_saint> el slime se hizo una tienda xd
-[00:55:38] [Server thread/INFO]: Xautral issued server command: /give Xautral minecraft:golden_apple 64
-[00:55:38] [Server thread/INFO]: [Xautral: Gave 64 [Golden Apple] to Xautral]
-[00:55:39] [Server thread/INFO]: Xautral issued server command: /give Xautral minecraft:golden_apple 64
-[00:55:39] [Server thread/INFO]: [Xautral: Gave 64 [Golden Apple] to Xautral]
-[00:55:56] [Async Chat Thread - #24/INFO]: [Not Secure] <OPlechStyles> rn in his country it's like 3AM or smth like that
-[00:56:05] [Async Chat Thread - #24/INFO]: [Not Secure] <OPlechStyles> and he's offline
-[00:56:08] [Async Chat Thread - #24/INFO]: [Not Secure] <mrsmartypants> me?
-[00:56:08] [Async Chat Thread - #24/INFO]: [Not Secure] <mrsmartypants> my country?
-[00:56:11] [Async Chat Thread - #24/INFO]: [Not Secure] <mrsmartypants> oh
-[00:56:16] [Async Chat Thread - #26/INFO]: [Not Secure] <OPlechStyles> no the guy from the shop
-[00:56:22] [Async Chat Thread - #26/INFO]: [Not Secure] <mrsmartypants> earl
-[00:56:24] [Async Chat Thread - #26/INFO]: [Not Secure] <mrsmartypants> early
-[00:56:26] [Async Chat Thread - #26/INFO]: [Not Secure] <mrsmartypants> its 4 am
-[00:56:32] [Async Chat Thread - #26/INFO]: [Not Secure] <mrsmartypants> for me
-[00:56:53] [Async Chat Thread - #26/INFO]: [Not Secure] <mrsmartypants> i bought from him a xp farm
-[00:57:05] [Async Chat Thread - #26/INFO]: [Not Secure] <mrsmartypants> wth
-[00:57:09] [Async Chat Thread - #26/INFO]: [Not Secure] <mrsmartypants> where is it
-[00:57:20] [Async Chat Thread - #26/INFO]: [Not Secure] <mrsmartypants> who destroyed it?
-[00:57:36] [Server thread/INFO]: Xautral was smashed by [Mod] kyo_saint
-[00:57:36] [Server thread/INFO]: Xautral lost connection: You are banned from this server
-[00:57:36] [Server thread/INFO]: Xautral left the game
-[00:57:39] [User Authenticator #55/INFO]: UUID of player Xautral is 86f4fd4a-173d-3e06-a1bf-669194d778d7
-[00:57:40] [Server thread/INFO]: Xautral joined the game
-[00:57:40] [Server thread/INFO]: Xautral[/127.9.216.32:32831] logged in with entity id 56629 at ([minecraft:overworld]-3639.482814458794, 64.71964768026344, 4548.392533590687)
-[00:57:40] [User Authenticator #56/INFO]: UUID of player itz_gan is ca1bc987-e6c9-3259-9306-9c250204f71d
-[00:57:42] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> bg
-[00:57:45] [Server thread/INFO]: [Flame Horde] itz_gan joined the game
-[00:57:45] [Server thread/INFO]: itz_gan[/127.253.182.203:48729] logged in with entity id 56636 at ([minecraft:overworld]-3615.5950189843975, 66.0, 4581.09239024833)
-[00:57:46] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> papeado
-[00:57:46] [Server thread/INFO]: Xautral issued server command: /tp @e[type=item] Xautral
-[00:57:46] [Server thread/INFO]: [Xautral: Teleported 27 entities to Xautral]
-[00:57:55] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[00:58:11] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint
-[00:58:11] [Server thread/INFO]: [Xautral: Teleported Xautral to [Mod] kyo_saint]
-[00:58:11] [Server thread/INFO]: itz_gan issued server command: //login messi109
-[00:58:18] [Server thread/INFO]: [Xautral: Set own game mode to Survival Mode]
-[00:58:18] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> xau
-[00:58:20] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[00:58:24] [Server thread/INFO]: [Xautral: Set own game mode to Survival Mode]
-[00:58:25] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> que
-[00:58:26] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> tu srv me saca todo el tiempo
-[00:58:27] [Server thread/INFO]: kyo_saint issued server command: /enchant kyo_saint minecraft:density 5
-[00:58:27] [Server thread/INFO]: [[Mod] kyo_saint: Applied enchantment Density V to [Mod] kyo_saint's item]
-[00:58:30] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> eres tu w
-[00:58:34] [Server thread/INFO]: kyo_saint issued server command: /enchant kyo_saint minecraft:wind_burst 2
-[00:58:34] [Server thread/INFO]: [[Mod] kyo_saint: Applied enchantment Wind Burst II to [Mod] kyo_saint's item]
-[00:58:35] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> 50 ms
-[00:58:42] [Server thread/INFO]: Xautral was smashed by [Mod] kyo_saint
-[00:58:42] [Server thread/INFO]: Xautral lost connection: You are banned from this server
-[00:58:42] [Server thread/INFO]: Xautral left the game
-[00:58:45] [User Authenticator #57/INFO]: UUID of player Xautral is 86f4fd4a-173d-3e06-a1bf-669194d778d7
-[00:58:46] [Server thread/INFO]: Xautral joined the game
-[00:58:46] [Server thread/INFO]: Xautral[/127.9.216.32:50351] logged in with entity id 57206 at ([minecraft:overworld]-3626.654887069333, 65.0, 4580.11991621337)
-[00:58:48] [Server thread/INFO]: Xautral issued server command: /tp @e[type=item] Xautral
-[00:58:48] [Server thread/INFO]: [Xautral: Teleported 43 entities to Xautral]
-[00:58:51] [Server thread/INFO]: Xautral issued server command: /gamerule keep_inventory true
-[00:58:51] [Server thread/INFO]: [Xautral: Gamerule keep_inventory is now set to: true]
-[00:58:54] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> a oliver le cayo un meteorito mientras caminaba por la calle
-[00:59:07] [Server thread/INFO]: [OPlechStyles: Set own game mode to Spectator Mode]
-[00:59:10] [Async Chat Thread - #26/INFO]: [Not Secure] <mrsmartypants> how much r amaphyst shards and amaphyst blocks?
-[00:59:12] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint
-[00:59:12] [Server thread/INFO]: [Xautral: Teleported Xautral to [Mod] kyo_saint]
-[00:59:14] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> ocupo totems
-[00:59:27] [Server thread/INFO]: Xautral was smashed by [Mod] kyo_saint with [Noir]
-[00:59:27] [Server thread/INFO]: Xautral lost connection: You are banned from this server
-[00:59:27] [Server thread/INFO]: Xautral left the game
-[00:59:29] [User Authenticator #58/INFO]: UUID of player Xautral is 86f4fd4a-173d-3e06-a1bf-669194d778d7
-[00:59:29] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> shoot
-[00:59:30] [Server thread/INFO]: Xautral joined the game
-[00:59:30] [Server thread/INFO]: Xautral[/127.9.216.32:40675] logged in with entity id 57651 at ([minecraft:overworld]-3600.0806224185717, 71.0, 4589.391821316217)
-[00:59:30] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> dejen amis aldeanos
-[00:59:32] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> 200 de daño
-[00:59:33] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint
-[00:59:33] [Server thread/INFO]: [Xautral: Teleported Xautral to [Mod] kyo_saint]
-[00:59:56] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> regala flechas kyo
-[01:00:21] [Async Chat Thread - #26/INFO]: [Not Secure] <mrsmartypants> brb
-[01:00:22] [Server thread/INFO]: mrsmartypants lost connection: Disconnected
-[01:00:22] [Server thread/INFO]: [Yugoslavia] mrsmartypants left the game
-[01:00:42] [Server thread/INFO]: Xautral issued server command: /give Xautral minecraft:ender_pearl 64
-[01:00:42] [Server thread/INFO]: [Xautral: Gave 64 [Ender Pearl] to Xautral]
-[01:00:46] [Server thread/INFO]: OPlechStyles issued server command: /tp OPlechStyles Xautral
-[01:00:46] [Server thread/INFO]: [OPlechStyles: Teleported OPlechStyles to Xautral]
-[01:00:47] [Server thread/INFO]: Xautral has made the advancement [Not Today, Thank You]
-[01:00:50] [Server thread/INFO]: [OPlechStyles: Set own game mode to Creative Mode]
-[01:00:56] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[01:00:57] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> espera
-[01:00:58] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> OPlechStyles
-[01:01:00] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> deja de cagar el palo
-[01:01:01] [Server thread/INFO]: [OPlechStyles: Set own game mode to Spectator Mode]
-[01:01:03] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Creative Mode]
-[01:01:05] [Server thread/INFO]: Xautral issued server command: /kill @e[type=#arrows]
-[01:01:05] [Server thread/INFO]: [Xautral: Killed 101 entities]
-[01:01:06] [Server thread/INFO]: [Xautral: Set own game mode to Survival Mode]
-[01:01:09] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Survival Mode]
-[01:01:16] [Server thread/INFO]: Xautral was smashed by [Mod] kyo_saint with [Noir]
-[01:01:16] [Server thread/INFO]: Xautral lost connection: You are banned from this server
-[01:01:16] [Server thread/INFO]: Xautral left the game
-[01:01:18] [User Authenticator #59/INFO]: UUID of player Xautral is 86f4fd4a-173d-3e06-a1bf-669194d778d7
-[01:01:19] [Server thread/INFO]: Xautral joined the game
-[01:01:19] [Server thread/INFO]: Xautral[/127.9.216.32:44123] logged in with entity id 58377 at ([minecraft:overworld]-3651.2545203353498, 64.0, 4573.73281139852)
-[01:01:20] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> shot
-[01:01:22] [Server thread/INFO]: Xautral issued server command: /ie unbreakable true
-[01:01:28] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> ando desatado
-[01:01:29] [Server thread/INFO]: Xautral issued server command: /ie enchant power 7
-[01:01:31] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> xau te compro unbreaking 3 y reparacion
-[01:01:35] [User Authenticator #60/INFO]: UUID of player mrsmartypants is 91f38f58-012f-311b-a7be-933f3f89eee0
-[01:01:35] [Server thread/INFO]: Xautral issued server command: /ie enchant piercing 7
-[01:01:37] [Server thread/INFO]: [Yugoslavia] mrsmartypants joined the game
-[01:01:37] [Server thread/INFO]: mrsmartypants[/127.135.132.143:51777] logged in with entity id 58620 at ([minecraft:overworld]-4203.226879862649, 65.0, 6939.213616330253)
-[01:01:39] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> itz_gan ahorita no puedo
-[01:01:40] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint
-[01:01:40] [Server thread/INFO]: [Xautral: Teleported Xautral to [Mod] kyo_saint]
-[01:01:43] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> :)
-[01:01:44] [Server thread/INFO]: OPlechStyles issued server command: /inv itz_gan
-[01:01:49] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> :(
-[01:01:53] [Server thread/INFO]: Villager Villager['Villager'/58645, uuid='4dcd2b59-810e-422a-8e12-c37976a183bb', l='ServerLevel[world]', x=-4197.99, y=64.00, z=6896.25, cpos=[-263, 431], tl=289, v=true] died, message: 'Villager was shot by Stray'
-[01:02:01] [Server thread/INFO]: Xautral was smashed by [Mod] kyo_saint with [Noir]
-[01:02:01] [Server thread/INFO]: Xautral lost connection: You are banned from this server
-[01:02:01] [Server thread/INFO]: Xautral left the game
-[01:02:03] [User Authenticator #61/INFO]: UUID of player Xautral is 86f4fd4a-173d-3e06-a1bf-669194d778d7
-[01:02:03] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> plech me puede vender?
-[01:02:03] [Server thread/INFO]: Xautral joined the game
-[01:02:03] [Server thread/INFO]: Xautral[/127.9.216.32:38027] logged in with entity id 58932 at ([minecraft:overworld]-3619.419858748648, 72.0, 4613.507774035158)
-[01:02:05] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint
-[01:02:05] [Server thread/INFO]: [Xautral: Teleported Xautral to [Mod] kyo_saint]
-[01:02:09] [Server thread/INFO]: OPlechStyles issued server command: /inv mrsmartypants
-[01:02:11] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> plech me puede vender xau?
-[01:02:41] [Server thread/INFO]: Xautral was smashed by [Mod] kyo_saint with [Noir]
-[01:02:41] [Server thread/INFO]: Xautral lost connection: You are banned from this server
-[01:02:41] [Server thread/INFO]: Xautral left the game
-[01:02:45] [User Authenticator #62/INFO]: UUID of player Xautral is 86f4fd4a-173d-3e06-a1bf-669194d778d7
-[01:02:45] [Server thread/INFO]: Xautral joined the game
-[01:02:45] [Server thread/INFO]: Xautral[/127.9.216.32:44785] logged in with entity id 59164 at ([minecraft:overworld]-3671.50290633348, 67.0, 4577.809116958014)
-[01:02:46] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> follada bro
-[01:02:47] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint
-[01:02:47] [Server thread/INFO]: [Xautral: Teleported Xautral to [Mod] kyo_saint]
-[01:02:48] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> fr
-[01:03:00] [Server thread/INFO]: OPlechStyles issued server command: /inv Xautral
-[01:03:14] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> espera
-[01:03:14] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[01:03:17] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> deja me pongo en lanza
-[01:03:19] [Server thread/INFO]: OPlechStyles issued server command: /inv kyo_saint
-[01:03:23] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> por mi culpa van a banear el mazo
-[01:03:27] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:sharpness 5
-[01:03:27] [Server thread/INFO]: [Xautral: Applied enchantment Sharpness V to Xautral's item]
-[01:03:30] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:fire_aspect 2
-[01:03:30] [Server thread/INFO]: [Xautral: Applied enchantment Fire Aspect II to Xautral's item]
-[01:03:32] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:knockback 2
-[01:03:32] [Server thread/INFO]: [Xautral: Applied enchantment Knockback II to Xautral's item]
-[01:03:33] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> esew
-[01:03:35] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:mending
-[01:03:35] [Server thread/INFO]: [Xautral: Applied enchantment Mending to Xautral's item]
-[01:03:35] [Server thread/INFO]: Villager Villager['Villager'/17711, uuid='c0f9c471-a2eb-465f-b7b2-8d089e7c2aa3', l='ServerLevel[world]', x=-3625.30, y=72.00, z=4615.33, cpos=[-227, 288], tl=59311, v=true] died, message: 'Villager was slain by Husk'
-[01:03:37] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:unbreaking 3
-[01:03:37] [Server thread/INFO]: [Xautral: Applied enchantment Unbreaking III to Xautral's item]
-[01:03:40] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> con lanza si me garcha
-[01:03:41] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:lunge
-[01:03:41] [Server thread/INFO]: [Xautral: Applied enchantment Lunge I to Xautral's item]
-[01:03:48] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> tienes q ver como juega fire con mazl jyo
-[01:03:51] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> kyo*
-[01:03:52] [Async Chat Thread - #26/INFO]: [Not Secure] <mrsmartypants> who has iron
-[01:03:58] [Server thread/INFO]: OPlechStyles issued server command: /tp OPlechStyles itz_gan
-[01:03:58] [Server thread/INFO]: [OPlechStyles: Teleported OPlechStyles to [Flame Horde] itz_gan]
-[01:04:09] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> yo le hice 1v1 a fire spear mace me lo cogi
-[01:04:12] [Server thread/INFO]: [Xautral: Set own game mode to Survival Mode]
-[01:04:21] [Server thread/INFO]: OPlechStyles issued server command: /tp 0 0 0
-[01:04:21] [Server thread/INFO]: [OPlechStyles: Teleported OPlechStyles to 0.500000, 0.000000, 0.500000]
-[01:04:25] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[01:04:26] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> xau ya puedes?
-[01:04:27] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> espera
-[01:04:31] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> me puse los cohetes equivocados
-[01:04:32] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> no
-[01:04:38] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Creative Mode]
-[01:04:50] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> bro nadie querra hacer 1v1 conmigo
-[01:04:57] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> perate me borre el inv
-[01:05:00] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> yo itz gan
-[01:05:01] [Server thread/INFO]: Xautral issued server command: /ie maxdurability 2348
-[01:05:03] [Server thread/INFO]: kyo_saint issued server command: /inv itz_gan
-[01:05:04] [Server thread/INFO]: Xautral issued server command: /ie maxdurability 2348
-[01:05:06] [Server thread/INFO]: Xautral issued server command: /ie maxdurability 2348
-[01:05:09] [Server thread/INFO]: Xautral issued server command: /ie maxdurability 2348
-[01:05:15] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> osea ahora no
-[01:05:18] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> sin mazo
-[01:05:19] [Server thread/INFO]: [Xautral: Set own game mode to Survival Mode]
-[01:05:20] [Server thread/INFO]: kyo_saint issued server command: /
-[01:05:23] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> sin mazo que
-[01:05:25] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[01:05:26] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> digo de cuando tenga mi kit pvp
-[01:05:27] [Server thread/INFO]: [OPlechStyles: Set own game mode to Creative Mode]
-[01:05:27] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> el 1v1
-[01:05:38] [Server thread/INFO]: [Xautral: Set own game mode to Survival Mode]
-[01:05:38] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Survival Mode]
-[01:05:45] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Creative Mode]
-[01:05:50] [Server thread/INFO]: kyo_saint issued server command: /inv itz_gan
-[01:05:55] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> deja weon
-[01:06:07] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[01:06:08] [Server thread/INFO]: Villager Villager['Villager'/17735, uuid='e6b8edc4-1950-4a23-addc-68a5658ce317', l='ServerLevel[world]', x=-3556.51, y=72.00, z=4617.47, cpos=[-223, 288], tl=62383, v=true] died, message: 'Villager was burned to a crisp while fighting Xautral'
-[01:06:10] [Server thread/INFO]: [OPlechStyles: Set own game mode to Spectator Mode]
-[01:06:14] [Server thread/INFO]: [Xautral: Set own game mode to Survival Mode]
-[01:06:18] [Server thread/INFO]: [OPlechStyles: Set own game mode to Creative Mode]
-[01:06:21] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> los crystals son legales?
-[01:06:23] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> si
-[01:06:28] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> ya tengo mi kit
-[01:06:28] [Server thread/INFO]: [OPlechStyles: Set own game mode to Spectator Mode]
-[01:06:31] [Server thread/INFO]: [OPlechStyles: Set own game mode to Creative Mode]
-[01:06:34] [Server thread/INFO]: OPlechStyles lost connection: Disconnected
-[01:06:34] [Server thread/INFO]: OPlechStyles left the game
-[01:06:39] [User Authenticator #63/INFO]: UUID of player PlechStyles is 30a6bf87-0e42-3387-ae3e-6c60f0e71d95
-[01:06:40] [Server thread/INFO]: kyo_saint issued server command: /enchant kyo_saint density 5
-[01:06:40] [Server thread/INFO]: [[Mod] kyo_saint: Applied enchantment Density V to [Mod] kyo_saint's item]
-[01:06:40] [Server thread/INFO]: [Kawesar Tribe] PlechStyles joined the game
-[01:06:40] [Server thread/INFO]: PlechStyles[/127.229.163.226:60781] logged in with entity id 61019 at ([minecraft:overworld]-200.31133681433016, 55.0, 701.1532816295079)
-[01:06:41] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> ay nexos?
-[01:06:52] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> ¿?
-[01:07:02] [Server thread/INFO]: Xautral issued server command: /ie enchant lunge 3
-[01:07:07] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> respawn nexo
-[01:07:07] [User Authenticator #64/INFO]: UUID of player OPlechStyles is 9c5026b5-1602-34df-9cd4-1dd4d84122b4
-[01:07:12] [Server thread/INFO]: OPlechStyles joined the game
-[01:07:12] [Server thread/INFO]: OPlechStyles[/127.229.163.226:35589] logged in with entity id 61319 at ([minecraft:overworld]-196.23750001192093, 58.38049097778406, 703.7031856496815)
-[01:07:13] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> respawn anchor?
-[01:07:14] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> que tiene
-[01:07:18] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> si
-[01:07:20] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> si que wey
-[01:07:21] [Server thread/INFO]: OPlechStyles lost connection: Disconnected
-[01:07:21] [Server thread/INFO]: OPlechStyles left the game
-[01:07:22] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> se venden?
-[01:07:27] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> si
-[01:07:34] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> valieron veg
-[01:07:50] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> mano en las wars sere el dominador
-[01:08:01] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> y yo cuando tenga mi lap me meteré a jugar
-[01:08:05] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> mazo-spear-crystals
-[01:08:14] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> enq andas?
-[01:08:19] [Server thread/INFO]: Xautral issued server command: /ie maxdurability 2319
-[01:08:20] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> 3
-[01:08:21] [Server thread/INFO]: Xautral issued server command: /ie maxdurability 23193
-[01:08:25] [Server thread/INFO]: Xautral issued server command: /ie maxdurability 23193
-[01:08:26] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> 3?
-[01:08:26] [Async Chat Thread - #24/INFO]: [Not Secure] <kyo_saint> itz gan 1v1 sword
-[01:08:30] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> dsp
-[01:08:34] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Survival Mode]
-[01:08:36] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> tengo tu mismo kit
-[01:08:38] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint
-[01:08:38] [Server thread/INFO]: [Xautral: Teleported Xautral to [Mod] kyo_saint]
-[01:08:41] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> ando esperando aq el dawn me venda los items
-[01:09:08] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Creative Mode]
-[01:09:11] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Survival Mode]
-[01:09:15] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> PlechStyles
-[01:09:21] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> aver tu eco
-[01:09:28] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> no
-[01:09:28] [Async Chat Thread - #26/INFO]: [Not Secure] <PlechStyles> q?
-[01:09:29] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> te va a robar
-[01:09:33] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> beuh
-[01:09:34] [Async Chat Thread - #24/INFO]: [Not Secure] <Xautral> tu economía
-[01:09:35] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> es ilegal
-[01:09:45] [Server thread/INFO]: Xautral issued server command: /summon minecraft:mannequin
-[01:09:45] [Server thread/INFO]: [Xautral: Summoned new Mannequin]
-[01:09:45] [Server thread/INFO]: Xautral issued server command: /summon minecraft:mannequin
-[01:09:45] [Server thread/INFO]: [Xautral: Summoned new Mannequin]
-[01:09:45] [Server thread/INFO]: Xautral issued server command: /summon minecraft:mannequin
-[01:09:45] [Server thread/INFO]: [Xautral: Summoned new Mannequin]
-[01:09:46] [Server thread/INFO]: Xautral issued server command: /summon minecraft:mannequin
-[01:09:46] [Server thread/INFO]: [Xautral: Summoned new Mannequin]
-[01:09:46] [Server thread/INFO]: Xautral issued server command: /summon minecraft:mannequin
-[01:09:46] [Server thread/INFO]: [Xautral: Summoned new Mannequin]
-[01:09:46] [Server thread/INFO]: Xautral issued server command: /summon minecraft:mannequin
-[01:09:46] [Server thread/INFO]: [Xautral: Summoned new Mannequin]
-[01:09:46] [Server thread/INFO]: Xautral issued server command: /summon minecraft:mannequin
-[01:09:46] [Server thread/INFO]: [Xautral: Summoned new Mannequin]
-[01:09:46] [Server thread/INFO]: Xautral issued server command: /summon minecraft:mannequin
-[01:09:46] [Server thread/INFO]: [Xautral: Summoned new Mannequin]
-[01:09:47] [Async Chat Thread - #24/INFO]: [Not Secure] <PlechStyles> nah mejor no itz_gan
-[01:09:47] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> además el es mod
-[01:09:55] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Creative Mode]
-[01:09:57] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Survival Mode]
-[01:09:58] [Async Chat Thread - #24/INFO]: [Not Secure] <itz_gan> kyo dawn
-[01:10:00] [Async Chat Thread - #24/INFO]: [Not Secure] <kyo_saint> se me chispoteo
-[01:10:05] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> pense que eras xau
-[01:10:18] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> la spear es de gay
-[01:10:24] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Creative Mode]
-[01:10:27] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> huevos cabron
-[01:10:29] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> deja de refilearte
-[01:10:30] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Survival Mode]
-[01:10:38] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> es como tener cheat
-[01:10:41] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> algo como reach
-[01:10:55] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint
-[01:10:55] [Server thread/INFO]: [Xautral: Teleported Xautral to [Mod] kyo_saint]
-[01:10:57] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> en mazo xau no me gana ni cagando
-[01:11:03] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> y en lanza ninguno
-[01:11:08] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> pero el chiste de pvp es pelear cada uno con su habilidad
-[01:11:13] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> porq nadie te puede pegar
-[01:11:17] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> y lo mismo con mazo
-[01:11:22] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> pero ambos se contrarresta end crystal
-[01:11:24] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> si yo empieso a volar a lo pelotudo no me pegas
-[01:11:24] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> y de ehcho
-[01:11:26] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> si me pueden pegar
-[01:11:29] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> ik
-[01:11:32] [Async Chat Thread - #26/INFO]: [Not Secure] <kyo_saint> pero me da hueva
-[01:11:32] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> itz_gan es el único que me ha matado en lanza
-[01:11:38] [Async Chat Thread - #26/INFO]: [Not Secure] <Xautral> osea el no usando lanza
-[01:11:42] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint
-[01:11:42] [Server thread/INFO]: [Xautral: Teleported Xautral to [Mod] kyo_saint]
-[01:11:48] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> kyo_saint domando lo tuve
-[01:12:02] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> sin enchats 7-0
-[01:12:08] [Async Chat Thread - #26/INFO]: [Not Secure] <itz_gan> y dsp se puso chits o algo
-[01:13:29] [Async Chat Thread - #27/INFO]: [Not Secure] <itz_gan> xau me vendes antes deq me valla
-[01:13:44] [Async Chat Thread - #27/INFO]: [Not Secure] <Xautral> nada
-[01:13:45] [Async Chat Thread - #27/INFO]: [Not Secure] <Xautral> estoyo cupado
-[01:13:59] [Async Chat Thread - #28/INFO]: [Not Secure] <itz_gan> te estan follando mejor dicho
-[01:14:18] [Async Chat Thread - #28/INFO]: [Not Secure] <Xautral> es qe no queiro que Kyo no me pueda pegar
-[01:14:25] [Async Chat Thread - #28/INFO]: [Not Secure] <Xautral> quiero hacerlo "justo"
-[01:14:29] [Async Chat Thread - #28/INFO]: [Not Secure] <itz_gan> bueno bye
-[01:14:36] [Async Chat Thread - #28/INFO]: [Not Secure] <itz_gan> mañana te compro
-[01:14:45] [Async Chat Thread - #28/INFO]: [Not Secure] <itz_gan> mañana matare al croara
-[01:14:49] [Async Chat Thread - #28/INFO]: [Not Secure] <itz_gan> croata**
-[01:15:00] [Server thread/INFO]: PlechStyles lost connection: Disconnected
-[01:15:00] [Server thread/INFO]: [Kawesar Tribe] PlechStyles left the game
-[01:15:09] [Server thread/INFO]: itz_gan lost connection: Disconnected
-[01:15:09] [Server thread/INFO]: [Flame Horde] itz_gan left the game
-[01:15:41] [Server thread/INFO]: kyo_saint issued server command: /inv Xautral
-[01:15:48] [Server thread/INFO]: kyo_saint issued server command: /inv Xautral
-[01:15:50] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Creative Mode]
-[01:15:51] [Server thread/INFO]: kyo_saint issued server command: /inv Xautral
-[01:15:56] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Survival Mode]
-[01:16:30] [Async Chat Thread - #29/INFO]: [Not Secure] <Xautral> ahh
-[01:16:35] [Async Chat Thread - #29/INFO]: [Not Secure] <Xautral> me quieres ganar en mi propio territorio?
-[01:17:28] [Async Chat Thread - #29/INFO]: [Not Secure] <Xautral> okey ya
-[01:17:31] [Async Chat Thread - #29/INFO]: [Not Secure] <Xautral> sin refill
-[01:17:33] [Async Chat Thread - #29/INFO]: [Not Secure] <Xautral> espera
-[01:17:33] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[01:17:39] [Async Chat Thread - #29/INFO]: [Not Secure] <Xautral> eso si me ofendió
-[01:17:39] [Server thread/INFO]: [Xautral: Set own game mode to Survival Mode]
-[01:17:56] [Async Chat Thread - #29/INFO]: [Not Secure] <kyo_saint> que que te popeara con spear
-[01:18:07] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint
-[01:18:07] [Server thread/INFO]: [Xautral: Teleported Xautral to [Mod] kyo_saint]
-[01:18:08] [Async Chat Thread - #29/INFO]: [Not Secure] <kyo_saint> dijiste que podia usar mis habilidades yo tambien se usar la lanza
-[01:18:53] [Server thread/INFO]: kyo_saint issued server command: /inv Xautral
-[01:18:59] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint Xautral
-[01:18:59] [Server thread/INFO]: [Xautral: Teleported [Mod] kyo_saint to Xautral]
-[01:19:46] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint Xautral
-[01:19:46] [Server thread/INFO]: [Xautral: Teleported [Mod] kyo_saint to Xautral]
-[01:20:48] [User Authenticator #65/INFO]: UUID of player PlechStyles is 30a6bf87-0e42-3387-ae3e-6c60f0e71d95
-[01:20:49] [Server thread/INFO]: [Kawesar Tribe] PlechStyles joined the game
-[01:20:49] [Server thread/INFO]: PlechStyles[/127.229.163.226:54727] logged in with entity id 70173 at ([minecraft:overworld]-190.69999998807907, 55.0, 715.3000000119209)
-[01:23:52] [Server thread/INFO]: kyo_saint issued server command: /inv Xautral
-[01:23:58] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint Xautral
-[01:23:58] [Server thread/INFO]: [Xautral: Teleported [Mod] kyo_saint to Xautral]
-[01:24:44] [Async Chat Thread - #31/INFO]: [Not Secure] <kyo_saint> cuantos totems tienes en el culo kbron
-[01:24:54] [Async Chat Thread - #31/INFO]: [Not Secure] <Xautral> acutalmente 5
-[01:25:51] [User Authenticator #66/INFO]: UUID of player OPlechStyles is 9c5026b5-1602-34df-9cd4-1dd4d84122b4
-[01:25:52] [Async Chat Thread - #31/INFO]: [Not Secure] <Xautral> not varias desventajas
-[01:25:53] [Server thread/INFO]: OPlechStyles joined the game
-[01:25:53] [Server thread/INFO]: OPlechStyles[/127.229.163.226:58383] logged in with entity id 75409 at ([minecraft:overworld]-196.23750001192093, 58.38049097778406, 703.7031856496815)
-[01:26:00] [Async Chat Thread - #31/INFO]: [Not Secure] <Xautral> y aún así te he popeado totems sin tocarte
-[01:26:06] [Server thread/INFO]: OPlechStyles issued server command: /tp 0 0 0
-[01:26:06] [Server thread/INFO]: [OPlechStyles: Teleported OPlechStyles to 0.500000, 0.000000, 0.500000]
-[01:27:14] [Server thread/INFO]: [OPlechStyles: Set own game mode to Spectator Mode]
-[01:27:48] [Async Chat Thread - #33/INFO]: [Not Secure] <OPlechStyles> oe xau
-[01:27:58] [Async Chat Thread - #33/INFO]: [Not Secure] <OPlechStyles> los minimans spawnean normal?
-[01:28:19] [Async Chat Thread - #33/INFO]: [Not Secure] <mrsmartypants> who put doris in the forest
-[01:28:27] [Server thread/INFO]: OPlechStyles issued server command: /tp OPlechStyles mrsmartypants
-[01:28:27] [Server thread/INFO]: [OPlechStyles: Teleported OPlechStyles to [Yugoslavia] mrsmartypants]
-[01:29:18] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint Xautral
-[01:29:18] [Server thread/INFO]: [Xautral: Teleported [Mod] kyo_saint to Xautral]
-[01:30:18] [Server thread/INFO]: Xautral issued server command: /inv kyo_saint
-[01:31:02] [Async Chat Thread - #35/INFO]: [Not Secure] <Xautral> eso pensé
-[01:31:13] [Async Chat Thread - #35/INFO]: [Not Secure] <kyo_saint> me quede sin cohetes
-[01:31:18] [Async Chat Thread - #35/INFO]: [Not Secure] <Xautral> y ese era mi plan
-[01:31:25] [Server thread/INFO]: kyo_saint issued server command: /inv Xautral
-[01:31:27] [Server thread/INFO]: Xautral issued server command: /inv kyo_saint
-[01:31:31] [Async Chat Thread - #35/INFO]: [Not Secure] <Xautral> aunque mientes
-[01:33:30] [Server thread/INFO]: OPlechStyles lost connection: Disconnected
-[01:33:30] [Server thread/INFO]: OPlechStyles left the game
-[01:34:06] [Server thread/INFO]: Xautral issued server command: /inv kyo_saint
-[01:34:32] [Server thread/INFO]: Xautral issued server command: /gamerule log_admin_commands true
-[01:34:32] [Server thread/INFO]: [Xautral: Gamerule log_admin_commands is now set to: true]
-[01:35:22] [Async Chat Thread - #37/INFO]: [Not Secure] <kyo_saint> bro vamos a cabar esto tengo sueño
-[01:35:38] [Async Chat Thread - #37/INFO]: [Not Secure] <Xautral> estoy en desventaja
-[01:35:42] [Async Chat Thread - #37/INFO]: [Not Secure] <Xautral> chunks bajos
-[01:35:44] [Async Chat Thread - #37/INFO]: [Not Secure] <kyo_saint> fuck
-[01:35:45] [Async Chat Thread - #37/INFO]: [Not Secure] <Xautral> no tengo texture pack
-[01:35:50] [Async Chat Thread - #37/INFO]: [Not Secure] <Xautral> se me traba la pc
-[01:36:11] [Server thread/INFO]: Xautral was speared by [Mod] kyo_saint
-[01:36:11] [Server thread/INFO]: Xautral lost connection: You are banned from this server
-[01:36:11] [Server thread/INFO]: Xautral left the game
-[01:36:13] [Async Chat Thread - #37/INFO]: [Not Secure] <kyo_saint> gg
-[01:36:14] [User Authenticator #67/INFO]: UUID of player Xautral is 86f4fd4a-173d-3e06-a1bf-669194d778d7
-[01:36:15] [Server thread/INFO]: Xautral joined the game
-[01:36:15] [Server thread/INFO]: Xautral[/127.9.216.32:56879] logged in with entity id 85141 at ([minecraft:overworld]-3322.997793018939, 72.30958777917498, 4618.821024433937)
-[01:36:18] [Async Chat Thread - #37/INFO]: [Not Secure] <Xautral> a lo veía venir
-[01:36:23] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Creative Mode]
-[01:36:27] [Async Chat Thread - #37/INFO]: [Not Secure] <Xautral> yo creo que edspués de esta uhmillada ya no tocaré minecraft por un tiempo
-[01:36:28] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[01:36:35] [Server thread/INFO]: Xautral lost connection: Disconnected
-[01:36:35] [Server thread/INFO]: Xautral left the game
-[01:36:47] [Async Chat Thread - #37/INFO]: [Not Secure] <kyo_saint> bro chill solo soy ht3 en spear mace elytra mace spear elytra
-[01:37:16] [Server thread/INFO]: PlechStyles issued server command: /msg xautral oye se q lees consola y quiero comprar shulkers y elytras
-[01:37:17] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Spectator Mode]
-[01:37:24] [Server thread/INFO]: [[Mod] kyo_saint: Set own game mode to Creative Mode]
-[01:37:26] [Async Chat Thread - #37/INFO]: [Not Secure] <kyo_saint> we
-[01:37:28] [Server thread/INFO]: PlechStyles issued server command: /msg oye se q lees consola y quiero comprar shulkers y elytras
-[01:37:32] [Async Chat Thread - #37/INFO]: [Not Secure] <PlechStyles> si?
-[01:38:12] [Async Chat Thread - #37/INFO]: [Not Secure] <kyo_saint> me pape a xau y creo que va a dejar de jugar
-[01:38:15] [Async Chat Thread - #37/INFO]: [Not Secure] <kyo_saint> por un tiempo
-[01:38:20] [Async Chat Thread - #37/INFO]: [Not Secure] <PlechStyles> ya fue ;v
-[01:38:25] [Async Chat Thread - #37/INFO]: [Not Secure] <kyo_saint> ik
-[01:38:43] [Async Chat Thread - #37/INFO]: [Not Secure] <kyo_saint> solo es que soy ht 3 overall spear y mace
-[01:38:45] [Async Chat Thread - #37/INFO]: [Not Secure] <kyo_saint> y elytra
-[01:39:10] [Server thread/INFO]: [Kawesar Tribe] PlechStyles has made the advancement [Who Needs Rockets?]
-[01:39:11] [Async Chat Thread - #37/INFO]: [Not Secure] <PlechStyles> yo apenas y me mato unos randoms en bedwars 1.8
-[01:39:15] [Async Chat Thread - #37/INFO]: [Not Secure] <kyo_saint> XD
-[01:39:30] [Server thread/INFO]: [Not Secure] [Server] deja me vuelvo a unir
-[01:39:36] [Server thread/INFO]: [Not Secure] [Server] no dejare que me humillen en mi propia casa
-[01:39:47] [Server thread/INFO]: PlechStyles issued server command: /ms se q lees consola y quiero comprar shulkers y elytras
-[01:40:07] [Async Chat Thread - #37/INFO]: [Not Secure] <kyo_saint> soy el mejor de mi pais vro que me vas a andar papeando
-[01:40:11] [Server thread/INFO]: [Not Secure] [Server] y esta vez solo un kit
-[01:40:15] [Server thread/INFO]: [Not Secure] [Server] yo estaba solo lanza y tu tenias hasta espada
-[01:40:32] [Server thread/INFO]: [Not Secure] [Server] plechy son 64 esmes
-[01:40:32] [Async Chat Thread - #37/INFO]: [Not Secure] <kyo_saint> voy spear mace viejo
-[01:40:40] [Server thread/INFO]: [Not Secure] [Server] entonces solo llevalo
-[01:40:41] [Async Chat Thread - #37/INFO]: [Not Secure] <PlechStyles> ambos?
-[01:40:51] [Async Chat Thread - #37/INFO]: [Not Secure] <kyo_saint> es que yo llevo el kit que acostumbro jugar xd
-[01:41:35] [User Authenticator #68/INFO]: UUID of player Xautral is 86f4fd4a-173d-3e06-a1bf-669194d778d7
-[01:41:38] [Server thread/INFO]: Xautral joined the game
-[01:41:38] [Server thread/INFO]: Xautral[/127.9.216.32:54451] logged in with entity id 86898 at ([minecraft:overworld]-170.30000001192093, 77.85801136543898, 184.3549765189809)
-[01:41:41] [Async Chat Thread - #37/INFO]: [Not Secure] <kyo_saint> tengo un sueño de mierda
-[01:41:53] [Async Chat Thread - #37/INFO]: [Not Secure] <Xautral> t/
-[01:41:56] [Async Chat Thread - #37/INFO]: [Not Secure] <kyo_saint> son casi las 11
-[01:42:59] [Async Chat Thread - #39/INFO]: [Not Secure] <kyo_saint> me voy a dormir
-[01:43:00] [Server thread/INFO]: Xautral issued server command: /tp kyo_saint
-[01:43:00] [Server thread/INFO]: [Xautral: Teleported Xautral to [Mod] kyo_saint]
-[01:43:07] [Async Chat Thread - #39/INFO]: [Not Secure] <Xautral> mañana practicaré
-[01:43:09] [Async Chat Thread - #39/INFO]: [Not Secure] <Xautral> y ahí si te haré mier
-[01:44:03] [Async Chat Thread - #39/INFO]: [Not Secure] <kyo_saint> hell nah
-[01:44:12] [Async Chat Thread - #39/INFO]: [Not Secure] <kyo_saint> sigue soñando lil brochacho
-[01:44:14] [Server thread/INFO]: kyo_saint lost connection: Disconnected
-[01:44:14] [Server thread/INFO]: [Mod] kyo_saint left the game
-[01:44:20] [Async Chat Thread - #39/INFO]: [Not Secure] <mrsmartypants> yo
-[01:44:21] [Async Chat Thread - #39/INFO]: [Not Secure] <Xautral> ese cabron me la va a pelar
-[01:44:32] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:protection 5
-[01:44:34] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:protection 4
-[01:44:34] [Server thread/INFO]: [Xautral: Applied enchantment Protection IV to Xautral's item]
-[01:44:35] [Async Chat Thread - #39/INFO]: [Not Secure] <mrsmartypants> any nation wanna trade stuff
-[01:44:35] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:protection 4
-[01:44:35] [Server thread/INFO]: [Xautral: Applied enchantment Protection IV to Xautral's item]
-[01:44:36] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:protection 4
-[01:44:36] [Server thread/INFO]: [Xautral: Applied enchantment Protection IV to Xautral's item]
-[01:44:50] [Server thread/INFO]: Xautral issued server command: /ie durability 289342897
-[01:44:52] [Server thread/INFO]: Xautral issued server command: /ie durability 28934
-[01:44:52] [Server thread/INFO]: Xautral issued server command: /ie durability 28934
-[01:44:53] [Server thread/INFO]: Xautral issued server command: /ie durability 28934
-[01:44:53] [Server thread/INFO]: Xautral issued server command: /ie durability 28934
-[01:44:56] [Server thread/INFO]: Xautral issued server command: /ie durability 0
-[01:44:57] [Server thread/INFO]: Xautral issued server command: /ie durability 0
-[01:44:57] [Server thread/INFO]: Xautral issued server command: /ie durability 0
-[01:44:59] [Server thread/INFO]: Xautral issued server command: /ie durability 0
-[01:45:00] [Server thread/INFO]: Xautral issued server command: /ie durability 0
-[01:45:01] [Server thread/INFO]: Xautral issued server command: /ie durability 28934
-[01:45:02] [Server thread/INFO]: Xautral issued server command: /ie durability 0
-[01:45:44] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:sharpness 5
-[01:45:44] [Server thread/INFO]: [Xautral: Applied enchantment Sharpness V to Xautral's item]
-[01:45:44] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:sharpness 5
-[01:45:44] [Server thread/INFO]: [Xautral: Applied enchantment Sharpness V to Xautral's item]
-[01:46:11] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:knockback 2
-[01:46:14] [Async Chat Thread - #41/INFO]: [Not Secure] <Xautral> PUTA MADRE
-[01:46:16] [Async Chat Thread - #41/INFO]: [Not Secure] <Xautral> YA ENTENDI POR QUE NO LE GANE
-[01:46:19] [Async Chat Thread - #41/INFO]: [Not Secure] <Xautral> NO TENÍA KNOCKBACK
-[01:46:28] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:knockback
-[01:46:30] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:knockback 2
-[01:46:30] [Server thread/INFO]: [Xautral: Applied enchantment Knockback II to Xautral's item]
-[01:46:31] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:knockback 2
-[01:46:33] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:knockback 2
-[01:46:34] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:knockback 2
-[01:46:40] [Server thread/INFO]: Xautral issued server command: /ie enchant knockback 2
-[01:46:41] [Server thread/INFO]: Xautral issued server command: /ie enchant knockback 2
-[01:46:45] [Async Chat Thread - #41/INFO]: [Not Secure] <PlechStyles> el o tu
-[01:46:49] [Async Chat Thread - #41/INFO]: [Not Secure] <Xautral> yo
-[01:46:54] [Async Chat Thread - #41/INFO]: [Not Secure] <Xautral> yo fui el que perdió
-[01:46:57] [Server thread/INFO]: Xautral issued server command: /inv kyo_saint
-[01:47:04] [Async Chat Thread - #41/INFO]: [Not Secure] <Xautral> bro...
-[01:47:11] [Server thread/INFO]: Xautral issued server command: /inv kyo_saint
-[01:47:25] [Async Chat Thread - #41/INFO]: [Not Secure] <Xautral> tenía enderchest ese bro
-[01:47:26] [Server thread/INFO]: Xautral issued server command: /inv kyo_saint
-[01:47:33] [Async Chat Thread - #41/INFO]: [Not Secure] <Xautral> rompió almenos todas las trampas del pvp
-[01:47:36] [Async Chat Thread - #41/INFO]: [Not Secure] <Xautral> usó mas de 1 kit
-[01:47:38] [Async Chat Thread - #41/INFO]: [Not Secure] <Xautral> estuvo todo el tiempo en el aire
-[01:47:41] [Async Chat Thread - #41/INFO]: [Not Secure] <Xautral> se refileo
-[01:47:45] [Async Chat Thread - #41/INFO]: [Not Secure] <Xautral> por que si checas su inv esta todo intacto
-[01:47:52] [Async Chat Thread - #42/INFO]: [Not Secure] <Xautral> y estuve todo el pvp resistiendo solo con cohetes y lanza
-[01:47:59] [Server thread/INFO]: Xautral issued server command: /inv kyo
-[01:48:24] [Async Chat Thread - #42/INFO]: [Not Secure] <Xautral> estoy bien encabronado
-[01:48:36] [Async Chat Thread - #42/INFO]: [Not Secure] <Xautral> por que no e sla primera vez que kyo se pasa por las bolas sudorosas el pvp
-[01:48:44] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:lunge 3
-[01:48:44] [Server thread/INFO]: [Xautral: Applied enchantment Lunge III to Xautral's item]
-[01:48:51] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:mending
-[01:48:51] [Server thread/INFO]: [Xautral: Applied enchantment Mending to Xautral's item]
-[01:48:51] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:mending
-[01:48:51] [Server thread/INFO]: [Xautral: Applied enchantment Mending to Xautral's item]
-[01:48:55] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:unbreaking 3
-[01:48:55] [Server thread/INFO]: [Xautral: Applied enchantment Unbreaking III to Xautral's item]
-[01:48:55] [Server thread/INFO]: Xautral issued server command: /enchant Xautral minecraft:unbreaking 3
-[01:48:55] [Server thread/INFO]: [Xautral: Applied enchantment Unbreaking III to Xautral's item]
-[01:49:03] [Server thread/INFO]: Xautral issued server command: /summon minecraft:rabbit ~ ~ ~ {NoAI:!b}
-[01:49:05] [Server thread/INFO]: Xautral issued server command: /summon minecraft:rabbit ~ ~ ~ {NoAI:1b}
-[01:49:05] [Server thread/INFO]: [Xautral: Summoned new Rabbit]
-[01:49:06] [Server thread/INFO]: [Xautral: Set own game mode to Survival Mode]
-[01:49:16] [Server thread/INFO]: [Kawesar Tribe] PlechStyles was speared by Xautral
-[01:49:16] [Server thread/INFO]: PlechStyles lost connection: You are banned from this server
-[01:49:16] [Server thread/INFO]: PlechStyles left the game
-[01:49:19] [Server thread/INFO]: Xautral issued server command: /pardon PlechStyles
-[01:49:19] [Server thread/INFO]: [Xautral: Unbanned PlechStyles]
-[01:49:19] [User Authenticator #69/INFO]: UUID of player PlechStyles is 30a6bf87-0e42-3387-ae3e-6c60f0e71d95
-[01:49:20] [Server thread/INFO]: [Kawesar Tribe] PlechStyles joined the game
-[01:49:20] [Server thread/INFO]: PlechStyles[/127.229.163.226:57313] logged in with entity id 89845 at ([minecraft:overworld]-181.19411913168045, 64.0, 749.25665231294)
-[01:49:24] [Server thread/INFO]: Xautral issued server command: /summon minecraft:rabbit ~ ~ ~ {NoAI:1b}
-[01:49:24] [Server thread/INFO]: [Xautral: Summoned new Rabbit]
-[01:49:24] [Server thread/INFO]: Xautral issued server command: /summon minecraft:rabbit ~ ~ ~ {NoAI:1b}
-[01:49:24] [Server thread/INFO]: [Xautral: Summoned new Rabbit]
-[01:49:24] [Server thread/INFO]: Xautral issued server command: /summon minecraft:rabbit ~ ~ ~ {NoAI:1b}
-[01:49:24] [Server thread/INFO]: [Xautral: Summoned new Rabbit]
-[01:49:24] [Server thread/INFO]: Xautral issued server command: /summon minecraft:rabbit ~ ~ ~ {NoAI:1b}
-[01:49:24] [Server thread/INFO]: [Xautral: Summoned new Rabbit]
-[01:49:34] [Async Chat Thread - #43/INFO]: [Not Secure] <PlechStyles> oe xautral q pides por mas minimans
-[01:49:38] [Async Chat Thread - #43/INFO]: [Not Secure] <Xautral> nno se venden
-[01:49:41] [Server thread/INFO]: Xautral issued server command: /tp PlechStyles
-[01:49:41] [Server thread/INFO]: [Xautral: Teleported Xautral to [Kawesar Tribe] PlechStyles]
-[01:49:43] [Async Chat Thread - #42/INFO]: [Not Secure] <Xautral> se encuentra
-[01:49:48] [Async Chat Thread - #42/INFO]: [Not Secure] <Xautral> si te esta dando items?
-[01:49:49] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[01:49:52] [Server thread/INFO]: Xautral issued server command: /tp 0 0 0
-[01:49:52] [Server thread/INFO]: [Xautral: Teleported Xautral to 0.500000, 0.000000, 0.500000]
-[01:49:53] [Async Chat Thread - #43/INFO]: [Not Secure] <PlechStyles> esq no spawnean ;v
-[01:49:59] [Async Chat Thread - #43/INFO]: [Not Secure] <PlechStyles> sip me da cosas
-[01:50:09] [Server thread/INFO]: Xautral issued server command: /scoreboard objectives setdisplay sidebar minispawn
-[01:50:09] [Server thread/INFO]: [Xautral: Set display slot sidebar to show objective minispawn]
-[01:50:43] [Server thread/INFO]: Xautral issued server command: /tp PlechStyles
-[01:50:43] [Server thread/INFO]: [Xautral: Teleported Xautral to [Kawesar Tribe] PlechStyles]
-[01:50:44] [Server thread/INFO]: [Xautral: Set own game mode to Survival Mode]
-[01:50:47] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[01:50:52] [Server thread/INFO]: [Xautral: Set own game mode to Survival Mode]
-[01:50:56] [Server thread/INFO]: Xautral issued server command: /summon minecraft:iron_golem
-[01:50:56] [Server thread/INFO]: [Xautral: Summoned new Iron Golem]
-[01:51:14] [Server thread/INFO]: Xautral issued server command: /summon minecraft:iron_golem
-[01:51:14] [Server thread/INFO]: [Xautral: Summoned new Iron Golem]
-[01:51:22] [Server thread/INFO]: [Kawesar Tribe] PlechStyles was speared by Xautral
-[01:51:22] [Server thread/INFO]: PlechStyles lost connection: You are banned from this server
-[01:51:22] [Server thread/INFO]: PlechStyles left the game
-[01:51:24] [User Authenticator #70/INFO]: UUID of player PlechStyles is 30a6bf87-0e42-3387-ae3e-6c60f0e71d95
-[01:51:24] [Server thread/INFO]: Disconnecting PlechStyles (/127.229.163.226:56711): You are banned from this server.
-Reason: ¡You have perished!
-[01:51:24] [Server thread/INFO]: PlechStyles (/127.229.163.226:56711) lost connection: You are banned from this server.
-Reason: ¡You have perished!
-[01:51:26] [User Authenticator #71/INFO]: UUID of player PlechStyles is 30a6bf87-0e42-3387-ae3e-6c60f0e71d95
-[01:51:26] [Server thread/INFO]: Disconnecting PlechStyles (/127.229.163.226:39105): You are banned from this server.
-Reason: ¡You have perished!
-[01:51:26] [Server thread/INFO]: PlechStyles (/127.229.163.226:39105) lost connection: You are banned from this server.
-Reason: ¡You have perished!
-[01:51:27] [Server thread/INFO]: Xautral issued server command: /pardon PlechStyles
-[01:51:27] [Server thread/INFO]: [Xautral: Unbanned PlechStyles]
-[01:51:28] [User Authenticator #72/INFO]: UUID of player PlechStyles is 30a6bf87-0e42-3387-ae3e-6c60f0e71d95
-[01:51:29] [Server thread/INFO]: [Kawesar Tribe] PlechStyles joined the game
-[01:51:29] [Server thread/INFO]: PlechStyles[/127.229.163.226:47141] logged in with entity id 90521 at ([minecraft:overworld]-177.29959599634188, 64.0, 744.4251024183266)
-[01:51:43] [Server thread/INFO]: Xautral issued server command: /tp PlechStyles
-[01:51:43] [Server thread/INFO]: [Xautral: Teleported Xautral to [Kawesar Tribe] PlechStyles]
-[01:51:46] [Server thread/INFO]: Xautral issued server command: /tp 0 0 0
-[01:51:46] [Server thread/INFO]: [Xautral: Teleported Xautral to 0.500000, 0.000000, 0.500000]
-[01:51:47] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[01:52:11] [Server thread/INFO]: Xautral issued server command: /scoreboard objectives setdisplay sidebar
-[01:52:11] [Server thread/INFO]: [Xautral: Cleared any objectives in display slot sidebar]
-[01:52:14] [Server thread/INFO]: Xautral issued server command: /tp PlechStyles
-[01:52:14] [Server thread/INFO]: [Xautral: Teleported Xautral to [Kawesar Tribe] PlechStyles]
-[01:52:26] [Server thread/INFO]: [Xautral: Set own game mode to Survival Mode]
-[01:52:36] [Server thread/INFO]: Xautral issued server command: /summon minecraft:warden ~ ~ ~ {NoAI:1b}
-[01:52:36] [Server thread/INFO]: [Xautral: Summoned new Warden]
-[01:53:26] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[01:53:27] [Server thread/INFO]: [Xautral: Set own game mode to Survival Mode]
-[01:53:37] [Server thread/INFO]: Villager Villager['Fisherman'/58641, uuid='ed074425-0f31-4e98-98b6-f9b6fd96da02', l='ServerLevel[world]', x=-4186.30, y=66.00, z=6935.65, cpos=[-262, 433], tl=62430, v=true] died, message: 'Fisherman was slain by Zombie'
-[01:54:21] [Server thread/INFO]: Xautral issued server command: /kill @n[type=minecraft:warden]
-[01:54:21] [Server thread/INFO]: [Xautral: Killed Warden]
-[01:54:31] [Server thread/INFO]: Xautral issued server command: /inv PlechStyles
-[01:54:53] [Async Chat Thread - #44/INFO]: [Not Secure] <PlechStyles> se me olvida q hay /inv
-[01:55:12] [Async Chat Thread - #45/INFO]: [Not Secure] <Xautral> sabes que
-[01:55:13] [Async Chat Thread - #45/INFO]: [Not Secure] <Xautral> olvidalo
-[01:55:18] [Async Chat Thread - #45/INFO]: [Not Secure] <Xautral> me estoy enojando por un juego
-[01:55:20] [Async Chat Thread - #45/INFO]: [Not Secure] <Xautral> que pendejo
-[01:55:21] [Server thread/INFO]: Xautral issued server command: /clear
-[01:55:21] [Server thread/INFO]: [Xautral: Removed 665 item(s) from player Xautral]
-[01:55:22] [Server thread/INFO]: [Xautral: Set own game mode to Creative Mode]
-[01:55:24] [Async Chat Thread - #45/INFO]: [Not Secure] <Xautral> de todas maneras
-[01:55:40] [Async Chat Thread - #45/INFO]: [Not Secure] <Xautral> tme quedo con saber que perdí por querer hacerle las cosas mas justas cuando el no lo fue
-[01:55:45] [Async Chat Thread - #45/INFO]: [Not Secure] <Xautral> afk
-[01:55:47] [Async Chat Thread - #45/INFO]: [Not Secure] <Xautral> iré a escuchar música
-[01:55:51] [Async Chat Thread - #44/INFO]: [Not Secure] <PlechStyles> perate
-[01:55:53] [Async Chat Thread - #44/INFO]: [Not Secure] <PlechStyles> el trade
-[01:56:21] [Async Chat Thread - #44/INFO]: [Not Secure] <Xautral> q
-[01:56:39] [Async Chat Thread - #44/INFO]: [Not Secure] <PlechStyles> la elytra y el stack de caparazones de shulk
-[01:56:43] [Async Chat Thread - #44/INFO]: [Not Secure] <PlechStyles> a cuanto me los dejas
-[01:56:57] [Async Chat Thread - #44/INFO]: [Not Secure] <Xautral> 32 bloques de esm
-[01:57:01] [Async Chat Thread - #44/INFO]: [Not Secure] <Xautral> 32 bloques de esm
-[01:57:10] [Async Chat Thread - #44/INFO]: [Not Secure] <PlechStyles> hija de la velga
-[01:57:11] [Server thread/INFO]: [Xautral: Set own game mode to Spectator Mode]
-[01:57:18] [Async Chat Thread - #44/INFO]: [Not Secure] <PlechStyles> me dijiste 64 esmeraldas
-[01:57:20] [Server thread/INFO]: Xautral was kicked due to keepalive timeout!
-[01:57:20] [Server thread/INFO]: Xautral lost connection: Timed out
-[01:57:20] [Server thread/INFO]: Xautral left the game
-[02:01:09] [Server thread/INFO]: [Not Secure] [Server] inflación
-[02:01:12] [Server thread/INFO]: There are 2 of a max of 20 players online: [Yugoslavia] mrsmartypants, [Kawesar Tribe] PlechStyles
-[02:01:33] [Async Chat Thread - #46/INFO]: [Not Secure] <PlechStyles> ah pero si te lo dijera itz gan ahi si 0.1 esmeraldas
-[02:01:41] [Server thread/INFO]: [Not Secure] [Server] a itz gan si se lo dejo fuerte
-[02:03:15] [Async Chat Thread - #48/INFO]: [Not Secure] <PlechStyles> es el momento no hay nadie
-[02:04:29] [Server thread/INFO]: [Kawesar Tribe] PlechStyles has completed the challenge [Cover Me in Debris]
-[02:05:14] [Server thread/INFO]: There are 2 of a max of 20 players online: [Yugoslavia] mrsmartypants, [Kawesar Tribe] PlechStyles
-[02:05:15] [Server thread/INFO]: [Not Secure] [Server] [Yugoslavia] mrsmartypants, [Kawesar Tribe] PlechStyles
-[02:05:19] [Server thread/INFO]: [Not Secure] [Server] como que nadie
-[02:05:28] [Async Chat Thread - #50/INFO]: [Not Secure] <PlechStyles> es un egipcio
-[02:05:32] [Async Chat Thread - #50/INFO]: [Not Secure] <PlechStyles> y habla ingles
-[02:05:36] [Async Chat Thread - #50/INFO]: [Not Secure] <PlechStyles> no me delatara
-[02:06:15] [Async Chat Thread - #50/INFO]: [Not Secure] <mrsmartypants> hi
-[02:06:21] [Async Chat Thread - #50/INFO]: [Not Secure] <PlechStyles> hi mrsmartypants
-[02:06:26] [Async Chat Thread - #50/INFO]: [Not Secure] <mrsmartypants> wanna trade
-[02:06:29] [Async Chat Thread - #50/INFO]: [Not Secure] <mrsmartypants> thing for hting
-[02:06:32] [Async Chat Thread - #50/INFO]: [Not Secure] <mrsmartypants> thing*
-[02:06:35] [Async Chat Thread - #50/INFO]: [Not Secure] <PlechStyles> what u want
-[02:06:38] [Async Chat Thread - #50/INFO]: [Not Secure] <mrsmartypants> what u have/
-[02:07:17] [Async Chat Thread - #50/INFO]: [Not Secure] <PlechStyles> uhh mending books and some diamonds
-[02:07:32] [Async Chat Thread - #50/INFO]: [Not Secure] <mrsmartypants> oooo i need these
-[02:07:37] [Async Chat Thread - #50/INFO]: [Not Secure] <PlechStyles> i'm very poor rn
-[02:07:44] [Async Chat Thread - #52/INFO]: [Not Secure] <mrsmartypants> i give emelards
-[02:08:16] [Async Chat Thread - #52/INFO]: [Not Secure] <mrsmartypants> i got 8 stacks how much u need?
-[02:08:17] [Async Chat Thread - #52/INFO]: [Not Secure] <PlechStyles> what of those u want
-[02:08:26] [Async Chat Thread - #52/INFO]: [Not Secure] <mrsmartypants> diamond
-[02:08:42] [Async Chat Thread - #52/INFO]: [Not Secure] <mrsmartypants> how much?
-[02:09:04] [Async Chat Thread - #52/INFO]: [Not Secure] <PlechStyles> 1 diamond for 5 emerald is good for u?
-[02:09:09] [Async Chat Thread - #52/INFO]: [Not Secure] <PlechStyles> or is too high?
-[02:09:17] [Async Chat Thread - #52/INFO]: [Not Secure] <mrsmartypants> 4 emelards and its a deal
-[02:09:22] [Async Chat Thread - #52/INFO]: [Not Secure] <PlechStyles> deal
-[02:09:28] [Async Chat Thread - #52/INFO]: [Not Secure] <mrsmartypants> i need 25 diamonds
-[02:09:29] [User Authenticator #73/INFO]: UUID of player OPlechStyles is 9c5026b5-1602-34df-9cd4-1dd4d84122b4
-[02:09:31] [Server thread/INFO]: OPlechStyles joined the game
-[02:09:31] [Server thread/INFO]: OPlechStyles[/127.229.163.226:56855] logged in with entity id 95427 at ([minecraft:overworld]-4281.545571746212, 66.8414424301829, 6946.164202719325)
-[02:09:53] [Server thread/INFO]: [OPlechStyles: Set own game mode to Creative Mode]
-[02:10:13] [Async Chat Thread - #52/INFO]: [Not Secure] <PlechStyles> how many do u want i have 20
-[02:10:17] [Async Chat Thread - #52/INFO]: [Not Secure] <PlechStyles> 25
-[02:10:25] [Async Chat Thread - #52/INFO]: [Not Secure] <PlechStyles> yep
-[02:10:29] [Async Chat Thread - #52/INFO]: [Not Secure] <PlechStyles> i have 25
-[02:10:33] [Async Chat Thread - #52/INFO]: [Not Secure] <mrsmartypants> ok
-[02:10:37] [Async Chat Thread - #52/INFO]: [Not Secure] <mrsmartypants> come to my location
-[02:10:42] [Async Chat Thread - #52/INFO]: [Not Secure] <mrsmartypants> how many emelards
-[02:11:33] [Async Chat Thread - #52/INFO]: [Not Secure] <PlechStyles> it would be 100 so 1 stack and 36 emeralds
-[02:12:16] [Server thread/INFO]: OPlechStyles issued server command: /tp PlechStyles OPlechStyles
-[02:12:16] [Server thread/INFO]: [OPlechStyles: Teleported [Kawesar Tribe] PlechStyles to OPlechStyles]
-[02:12:23] [Async Chat Thread - #52/INFO]: [Not Secure] <mrsmartypants> ok
-[02:12:27] [Async Chat Thread - #52/INFO]: [Not Secure] <mrsmartypants> hello
-[02:12:39] [Async Chat Thread - #52/INFO]: [Not Secure] <PlechStyles> thx
-[02:12:42] [Async Chat Thread - #52/INFO]: [Not Secure] <mrsmartypants> good doing bussiniss with u sir
-[02:12:43] [Async Chat Thread - #52/INFO]: [Not Secure] <mrsmartypants> np
-[02:12:51] [Server thread/INFO]: [Yugoslavia] mrsmartypants has made the advancement [Cover Me with Diamonds]
-[02:13:06] [Server thread/INFO]: OPlechStyles issued server command: /tp PlechStyles -125 70 700
-[02:13:06] [Server thread/INFO]: [OPlechStyles: Teleported [Kawesar Tribe] PlechStyles to -124.500000, 70.000000, 700.500000]
-[02:13:27] [Server thread/INFO]: OPlechStyles lost connection: Disconnected
-[02:13:27] [Server thread/INFO]: OPlechStyles left the game
-[02:14:31] [Async Chat Thread - #53/INFO]: [Not Secure] <mrsmartypants> btw how u teleport?
-[02:14:52] [Async Chat Thread - #53/INFO]: [Not Secure] <PlechStyles> using my mod account
-[02:14:59] [Async Chat Thread - #53/INFO]: [Not Secure] <mrsmartypants> oh
-[02:17:21] [User Authenticator #74/INFO]: UUID of player OPlechStyles is 9c5026b5-1602-34df-9cd4-1dd4d84122b4
-[02:17:22] [Server thread/INFO]: OPlechStyles joined the game
-[02:17:22] [Server thread/INFO]: OPlechStyles[/127.229.163.226:49519] logged in with entity id 97876 at ([minecraft:overworld]-4265.803845663002, 67.58576333588552, 6925.729939221729)
-[02:17:36] [Server thread/INFO]: OPlechStyles issued server command: /tp 0 0 0
-[02:17:36] [Server thread/INFO]: [OPlechStyles: Teleported OPlechStyles to 0.500000, 0.000000, 0.500000]
-[02:17:39] [Server thread/INFO]: [OPlechStyles: Set own game mode to Spectator Mode]
-[02:18:27] [Server thread/INFO]: [OPlechStyles: Set own game mode to Creative Mode]
-[02:19:10] [Server thread/INFO]: OPlechStyles lost connection: Disconnected
-[02:19:10] [Server thread/INFO]: OPlechStyles left the game
-[02:19:24] [Async Chat Thread - #55/INFO]: [Not Secure] <PlechStyles> i think i'm going to sleep rn
-[02:19:35] [Async Chat Thread - #55/INFO]: [Not Secure] <PlechStyles> it's very late in here
-[02:19:41] [Async Chat Thread - #55/INFO]: [Not Secure] <PlechStyles> well bye
-[02:19:51] [Server thread/INFO]: PlechStyles lost connection: Disconnected
-[02:19:51] [Server thread/INFO]: [Kawesar Tribe] PlechStyles left the game
-[02:32:22] [Server thread/INFO]: mrsmartypants lost connection: Disconnected
-[02:32:22] [Server thread/INFO]: [Yugoslavia] mrsmartypants left the game
-[02:44:00] [Server thread/INFO]: There are 0 of a max of 20 players online: 
-[02:44:02] [Server thread/INFO]: Stopping the server
-[02:44:02] [Server thread/INFO]: Stopping server
-[02:44:02] [Server thread/INFO]: [LoginSecurity] Disabling LoginSecurity v3.2.0
-[02:44:02] [Server thread/INFO]: [LoginSecurity] Waiting for queued tasks...
-[02:44:02] [Server thread/INFO]: [LoginSecurity] ExecutorService shut down, ready to disable.
-[02:44:02] [Server thread/INFO]: [ItemEdit] Disabling ItemEdit v3.7.10
-[02:44:02] [Server thread/INFO]: [OpenInv] Disabling OpenInv v5.3.3
-[02:44:02] [Server thread/INFO]: [SkinsRestorer] Disabling SkinsRestorer v15.12.4
-[02:44:02] [Server thread/INFO]: [ViaBackwards] Disabling ViaBackwards v5.11.0
-[02:44:02] [Server thread/INFO]: [ViaVersion] Disabling ViaVersion v5.11.0
-[02:44:02] [Server thread/INFO]: [ViaVersion] ViaVersion has been disabled; uninjected the platform and shut down the scheduler.
-[02:44:02] [Server thread/INFO]: Saving players
-[02:44:02] [Server thread/INFO]: Saving worlds
-[02:44:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Saved 7 block chunks, 104 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.05s
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
-[02:44:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.00s
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
-[02:44:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0.00s
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
-[02:44:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
-[02:44:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[02:44:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[02:44:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[02:44:02] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
-[02:44:02] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
-[02:44:02] [Server thread/INFO]: All RegionFile I/O tasks to complete
-[02:44:02] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
-[02:44:02] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
+[18:51:55] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.2+10-LTS; Microsoft Microsoft-13053558) on Linux 6.8.0-1052-azure (amd64)
+[18:51:55] [ServerMain/INFO]: [bootstrap] Loading Paper 26.1.2-74-ver/26.1.2@e4e17fc (2026-07-06T16:51:09Z) for Minecraft 26.1.2
+[18:51:56] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[18:51:56] [ServerMain/INFO]: [PluginInitializerManager] Initialized 6 plugins
+[18:51:56] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (6):
+ - ItemEdit (3.7.10), LoginSecurity (3.2.0), OpenInv (5.3.3), SkinsRestorer (15.12.4), ViaBackwards (5.11.0), ViaVersion (5.11.0)
+[18:52:02] [ServerMain/WARN]: You have used the Paper command line EULA agreement flag.
+[18:52:02] [ServerMain/WARN]: By using this setting you are indicating your agreement to Mojang's EULA (https://aka.ms/MinecraftEULA).
+[18:52:02] [ServerMain/WARN]: If you do not agree to the above EULA please stop your server and remove this flag immediately.
+[18:52:02] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[18:52:04] [ServerMain/INFO]: Loaded 1515 recipes
+[18:52:04] [ServerMain/INFO]: Loaded 1617 advancements
+[18:52:04] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[18:52:05] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 592.9ms
+[18:52:05] [Server thread/INFO]: Starting minecraft server version 26.1.2
+[18:52:05] [Server thread/INFO]: Loading properties
+[18:52:05] [Server thread/INFO]: This server is running Paper version 26.1.2-74-ver/26.1.2@e4e17fc (2026-07-06T16:51:09Z) (Implementing API version 26.1.2.build.74-stable)
+[18:52:05] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[18:52:05] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[18:52:05] [Server thread/INFO]: Using 4 threads for Netty based IO
+[18:52:06] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[18:52:06] [Server thread/INFO]: Default game type: SURVIVAL
+[18:52:06] [Server thread/INFO]: Generating keypair
+[18:52:06] [Server thread/INFO]: Starting Minecraft server on *:25565
+[18:52:06] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[18:52:06] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [OpenInv] Loading 1 libraries... please wait
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [OpenInv] Loaded library /workspaces/minecraftserver/libraries/org/xerial/sqlite-jdbc/3.49.1.0/sqlite-jdbc-3.49.1.0.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loading 5 libraries... please wait
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/adventure-api/5.1.1/adventure-api-5.1.1.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/adventure-key/5.1.1/adventure-key-5.1.1.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/org/jetbrains/annotations/26.1.0/annotations-26.1.0.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/adventure-platform-bukkit/4.4.1/adventure-platform-bukkit-4.4.1.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/adventure-platform-api/4.4.1/adventure-platform-api-4.4.1.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/adventure-text-serializer-bungeecord/4.4.1/adventure-text-serializer-bungeecord-4.4.1.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/adventure-nbt/4.21.0/adventure-nbt-4.21.0.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/adventure-text-serializer-gson-legacy-impl/4.21.0/adventure-text-serializer-gson-legacy-impl-4.21.0.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/adventure-text-serializer-json-legacy-impl/4.21.0/adventure-text-serializer-json-legacy-impl-4.21.0.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/adventure-platform-facet/4.4.1/adventure-platform-facet-4.4.1.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/adventure-platform-viaversion/4.4.1/adventure-platform-viaversion-4.4.1.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/adventure-text-minimessage/5.1.1/adventure-text-minimessage-5.1.1.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/adventure-text-serializer-gson/5.1.1/adventure-text-serializer-gson-5.1.1.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/adventure-text-serializer-json/5.1.1/adventure-text-serializer-json-5.1.1.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/option/1.1.0/option-1.1.0.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/adventure-text-serializer-commons/5.1.1/adventure-text-serializer-commons-5.1.1.jar
+[18:52:07] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/minecraftserver/libraries/net/kyori/adventure-text-serializer-legacy/5.1.1/adventure-text-serializer-legacy-5.1.1.jar
+[18:52:07] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.11.0
+[18:52:07] [Server thread/INFO]: [ViaVersion] ViaVersion 5.11.0 is now loaded. Registering protocol transformers and injecting...
+[18:52:08] [Server thread/INFO]: [ViaBackwards] Loading translations...
+[18:52:08] [Server thread/INFO]: [ViaBackwards] Registering protocols...
+[18:52:09] [Server thread/INFO]: [ViaBackwards] Loading server plugin ViaBackwards v5.11.0
+[18:52:09] [Server thread/INFO]: [SkinsRestorer] Loading server plugin SkinsRestorer v15.12.4
+[18:52:09] [Server thread/INFO]: [OpenInv] Loading server plugin OpenInv v5.3.3
+[18:52:09] [Server thread/INFO]: [ItemEdit] Loading server plugin ItemEdit v3.7.10
+[18:52:09] [Server thread/INFO]: [LoginSecurity] Loading server plugin LoginSecurity v3.2.0
+[18:52:09] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[18:52:09] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.12.4
+[18:52:10] [Server thread/INFO]: [SkinsRestorer] Running on Minecraft 26.1.2.
+[18:52:10] [Server thread/INFO]: [SkinsRestorer] Using paper join listener!
+[18:52:10] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[18:52:10] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[18:52:10] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[18:52:10] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[18:52:10] [Server thread/INFO]: Preparing level "world"
+[18:52:11] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[18:52:11] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
+[18:52:11] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |   SkinsRestorer   |
+[18:52:11] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |-------------------|
+[18:52:11] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |  Standalone Mode  |
+[18:52:11] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
+[18:52:11] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[18:52:11] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Version: 15.12.4
+[18:52:11] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Commit: a5b2c20
+[18:52:11] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     This is the latest version!
+[18:52:11] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[18:52:11] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Do you have issues? Read our troubleshooting guide: https://skinsrestorer.net/docs/troubleshooting
+[18:52:11] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Want to support SkinsRestorer or receive priority support? Become a supporter: https://skinsrestorer.net/pricing
+[18:52:11] [Server thread/INFO]: Loading 36 persistent chunks for level 'minecraft:overworld'...
+[18:52:11] [Server thread/INFO]: Preparing spawn area: 21%
+[18:52:12] [Server thread/INFO]: Prepared spawn area in 627 ms
+[18:52:12] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[18:52:12] [Server thread/INFO]: Prepared spawn area in 3 ms
+[18:52:12] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[18:52:12] [Server thread/INFO]: Prepared spawn area in 0 ms
+[18:52:12] [Server thread/INFO]: Done preparing level "world" (1.320s)
+[18:52:12] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.11.0
+[18:52:12] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 26.1-26.1.2 (775)
+[18:52:12] [Server thread/INFO]: [ViaBackwards] Enabling ViaBackwards v5.11.0
+[18:52:12] [Server thread/INFO]: [OpenInv] Enabling OpenInv v5.3.3
+[18:52:12] [Server thread/INFO]: [ItemEdit] Enabling ItemEdit v3.7.10
+[18:52:12] [Server thread/INFO]: [ItemEdit] Selected Storage Type: YAML
+[18:52:12] [Server thread/INFO]: [ItemEdit] Unable to hook into Vault
+[18:52:12] [Server thread/INFO]: [ItemEdit] # Enabled (took 209 ms)
+[18:52:12] [Server thread/INFO]: [LoginSecurity] Enabling LoginSecurity v3.2.0
+[18:52:12] [Server thread/INFO]: [LoginSecurity] Loading base translations from "en_us"
+[18:52:12] [Server thread/INFO]: [LoginSecurity] Loading specified translations from "en_us"
+[18:52:12] [Server thread/INFO]: [LoginSecurity] Registering commands...
+[18:52:12] [Server thread/INFO]: [LoginSecurity] Registering listeners...
+[18:52:12] [Server thread/WARN]: [LoginSecurity] "LoginSecurity v3.2.0" has registered a listener for org.spigotmc.event.player.PlayerSpawnLocationEvent on method "public void com.lenis0012.bukkit.loginsecurity.modules.general.PlayerListener.onPlayerSpawn(org.spigotmc.event.player.PlayerSpawnLocationEvent)", but the event is Deprecated. "Listening to this event causes the player to be created early. Using the player from this event will result in undefined behavior. Prefer AsyncPlayerSpawnLocationEvent."; please notify the authors [lenis0012].
+[18:52:12] [Server thread/INFO]: [LoginSecurity] Using 1.12+ map captcha renderer
+[18:52:13] [Server thread/INFO]: [spark] Starting background profiler...
+[18:52:13] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[18:52:13] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[18:52:13] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[18:52:13] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[18:52:13] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[18:52:13] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[18:52:13] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[18:52:13] [Server thread/INFO]: Running delayed init tasks
+[18:52:13] [Server thread/INFO]: Done (18.750s)! For help, type "help"
+[18:52:13] [Craft Scheduler Thread - 2 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
+[18:57:04] [User Authenticator #0/INFO]: UUID of player Slimegolembross is eccfda82-36bb-34f6-990b-f38cbf3c2466
+[18:57:04] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [LoginSecurity]
+[18:57:06] [Server thread/INFO]: [Kawesar Tribe] Slimegolembross joined the game
+[18:57:06] [Server thread/INFO]: Slimegolembross[/127.148.198.165:52831] logged in with entity id 1 at ([minecraft:overworld]-196.93079106452893, 55.0, 725.152040685062)
+[18:57:20] [Async Chat Thread - #0/INFO]: [Not Secure] <Slimegolembross> hola
+[18:59:59] [Server thread/INFO]: Stopping the server
+[18:59:59] [Server thread/INFO]: Stopping server
+[18:59:59] [Server thread/INFO]: [LoginSecurity] Disabling LoginSecurity v3.2.0
+[18:59:59] [Server thread/INFO]: [LoginSecurity] Waiting for queued tasks...
+[18:59:59] [Server thread/INFO]: [LoginSecurity] ExecutorService shut down, ready to disable.
+[18:59:59] [Server thread/INFO]: [ItemEdit] Disabling ItemEdit v3.7.10
+[18:59:59] [Server thread/INFO]: [OpenInv] Disabling OpenInv v5.3.3
+[18:59:59] [Server thread/INFO]: [SkinsRestorer] Disabling SkinsRestorer v15.12.4
+[18:59:59] [Server thread/INFO]: [ViaBackwards] Disabling ViaBackwards v5.11.0
+[18:59:59] [Server thread/INFO]: [ViaVersion] Disabling ViaVersion v5.11.0
+[18:59:59] [Server thread/INFO]: [ViaVersion] ViaVersion has been disabled; uninjected the platform and shut down the scheduler.
+[18:59:59] [Server thread/INFO]: Saving players
+[18:59:59] [Server thread/INFO]: Slimegolembross lost connection: Server closed
+[18:59:59] [Server thread/INFO]: Slimegolembross left the game
+[18:59:59] [Server thread/INFO]: Saving worlds
+[18:59:59] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[18:59:59] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[18:59:59] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[18:59:59] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[19:00:00] [Server thread/INFO]: [ChunkHolderManager] Saved 654 block chunks, 650 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 1.38s
+[19:00:00] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[19:00:00] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[19:00:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[19:00:00] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[19:00:00] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[19:00:00] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[19:00:00] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.00s
+[19:00:00] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[19:00:00] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[19:00:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[19:00:00] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
+[19:00:00] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
+[19:00:00] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
+[19:00:00] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0.00s
+[19:00:00] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
+[19:00:00] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
+[19:00:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[19:00:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[19:00:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[19:00:00] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[19:00:00] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[19:00:00] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[19:00:00] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[19:00:00] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
